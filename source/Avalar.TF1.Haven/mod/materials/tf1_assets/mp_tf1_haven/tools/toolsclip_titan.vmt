@@ -1,0 +1,12 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/tools/toolsclip_titan"
+	//"srgb?$basetexture" "tools/toolsclip_titan-dx10"
+	"$translucent" "1"
+	"%compilenodraw" 1
+	"%compilepassbullets" 1
+	"%playerclip_titan" 1
+	"$surfaceprop" "default_silent"
+	"%keywords" "tools"
+	"%noclimb" 1
+}

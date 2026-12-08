@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\domestic\bar_signs_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\domestic\bar_signs_nml"
+}

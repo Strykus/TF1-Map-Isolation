@@ -1,0 +1,45 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/harmony_retwall_panels_seeping01_bm"
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/harmony_retwall_panels_seeping01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/harmony_retwall_panels_seeping01_nml"
+	"$specularboost" "1"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/harmony_retwall_panels_seeping01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/harmony_retwall_panels_seeping01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "-1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "2.5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2.58"
+	"$shininess" "world\harmony_mines\harmony_retwall_panels_seeping01_exp"
+	"$envmapLightScale" ".99"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.4705882 0.2705882 0]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "metal"
+	"$basetexture2" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/harmony_retwall_panels01_col"
+	"$bumpmap2" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/harmony_retwall_panels01_nml"
+	"$specularboost2" ".75"
+	"$reflectiontint2" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/harmony_retwall_panels01_spc"
+	"$reflectiontintshininess2" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/harmony_retwall_panels01_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "2.5"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\harmony_mines\harmony_retwall_panels01_exp"
+	"$envmapLightScale2" ".95"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.75 0.75 0.75]"
+	"$speculartint2" "[1 1 1]"
+	
+}

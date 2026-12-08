@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\domestic\walk_dontwalk_light_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\domestic\walk_dontwalk_light_nml"
+}

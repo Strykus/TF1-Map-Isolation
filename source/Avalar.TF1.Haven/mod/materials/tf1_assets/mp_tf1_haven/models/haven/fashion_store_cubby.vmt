@@ -1,0 +1,11 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "plaster"
+	"$basetexture" "models\haven\fashion_store_cubby_col"
+	"$selfillum" "1"
+	"$selfillummask" "models\haven\fashion_store_cubby_ilm"
+	"$selfillumtint" "[1 0.9058824 0.6588235]"
+}

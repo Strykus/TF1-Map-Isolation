@@ -1,0 +1,15 @@
+{
+  "built": true,
+  "source": "G:\\EAG\\Titanfall2\\R2Northstar\\mods\\Northstar.CustomServers\\mod\\scripts\\vscripts\\gamemodes\\_gamemode_at.nut",
+  "sourceSHA256": "91bdce7edf946f1fd299235094398782baac5bec4368526612762a45cdbc7955",
+  "outputSHA256": "ee6e1237a21313599dceb003e825a4179fa7af44aa86f9f7b0ba41b171a1a10e",
+  "goblinSHA256": "e1a7441c848f07a5b19cf4b13c0bebf78c60db12112d692f27253010ae622a42",
+  "map": "mp_tf1_harmony_mines",
+  "nativeFunction": "AiGameModes_SpawnDropShip",
+  "flightPathFilter": "GetZiplineDropshipSpawns",
+  "behavior": "Four native grunts rappel from a hovering dropship; other infantry retain native pods",
+  "fallback": "Native pod when no flight-path-tested point exists in the active camp",
+  "nativeBountyTrackingPreserved": true,
+  "orientationAudit": "Native map-load node analysis and eight-yaw flight/zipline checks; only engine-checked owned spawn records",
+  "runtimeVerified": false
+}

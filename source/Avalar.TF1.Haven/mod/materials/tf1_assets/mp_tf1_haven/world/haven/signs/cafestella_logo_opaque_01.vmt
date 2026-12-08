@@ -1,0 +1,8 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"UnlitTexture"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_haven/world/haven/signs/cafestella_logo_01_col"
+}

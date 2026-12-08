@@ -1,0 +1,26 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/floors/garage_cement_imc_02_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/floors/garage_cement_imc_02_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/floors/garage_cement_imc_02_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/world/floors/garage_cement_imc_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1.25"
+	"$fresnelcurvesharpness" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2.13"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\floors\garage_cement_IMC_02_exp"
+	"$envmaplightscale" ".95"
+	"$detailnormal" "tf1_assets/mp_tf1_training_ground/world/detail/concrete_01_dm_nml"
+	"$detailnormalmode" "1"
+	"$detailscale" "8"
+}

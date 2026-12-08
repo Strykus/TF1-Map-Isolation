@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "models\haven\haven_elevator_directory01_col"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\haven\haven_elevator_directory01_spc"
+	"$reflectiontintshininess" "models\haven\haven_elevator_directory01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "1.91"
+	"$envmaptint" "[0.65 0.65 0.65]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "1.25"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\haven\haven_elevator_directory01_exp"
+}

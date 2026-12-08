@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\foliage\flower_tree_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\foliage\flower_tree_nml"
+	"$alphatest"			1
+	"$alpha"				1
+	"$nocull"               1
+}

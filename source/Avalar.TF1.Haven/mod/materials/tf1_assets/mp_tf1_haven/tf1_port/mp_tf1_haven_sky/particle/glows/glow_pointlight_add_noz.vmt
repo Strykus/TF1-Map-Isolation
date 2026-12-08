@@ -1,0 +1,11 @@
+"spritecard"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/tf1_port/mp_tf1_haven_sky/particle/glows/glow_pointlight"
+	$additive 1
+
+	$ignorez 1
+	$depthblend 0
+
+	$vertexFogAmount 1
+
+}

@@ -1,0 +1,12 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$decal" "1"
+	"$decalscale" ".25"
+	"$nodecal" "1"
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/decal/rust_drips_512_col"
+	"$translucent" "1"
+}

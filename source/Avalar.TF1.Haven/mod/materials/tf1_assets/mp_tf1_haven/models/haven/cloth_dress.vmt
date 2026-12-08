@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "default"
+	"$basetexture" "models\haven\cloth_dress_col"
+	"$bumpmap" "models\haven\cloth_dress_nml"
+	"$alphatest" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\haven\cloth_dress_spc"
+	"$reflectiontintshininess" "models\haven\cloth_dress_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "12"
+	"$fresnelcurvesharpness" "1"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\haven\cloth_dress_exp"
+}

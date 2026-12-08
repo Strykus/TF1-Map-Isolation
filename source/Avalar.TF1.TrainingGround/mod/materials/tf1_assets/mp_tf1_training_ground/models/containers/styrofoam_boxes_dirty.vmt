@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/containers/styrofoam_box_dirty_col"
+	"$surfaceprop" "default"
+}

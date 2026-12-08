@@ -1,0 +1,25 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\furniture\counter_shop_01_col"
+	"$bumpmap" "models\furniture\counter_shop_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\furniture\counter_shop_01_spc"
+	"$reflectiontintshininess" "models\furniture\counter_shop_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "2"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "-1"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\furniture\counter_shop_01_exp"
+}

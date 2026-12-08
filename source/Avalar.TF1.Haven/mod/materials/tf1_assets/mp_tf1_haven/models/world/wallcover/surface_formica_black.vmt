@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "world\wallcover\surface_formica_black_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "world\wallcover\surface_formica_black_nml"
+}

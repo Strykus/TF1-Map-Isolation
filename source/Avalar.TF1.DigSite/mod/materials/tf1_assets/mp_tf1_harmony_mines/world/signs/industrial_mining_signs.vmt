@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/signs/industrial_mining_signs_col"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/world/signs/industrial_mining_signs_nml"
+	"$surfaceprop" "metalvent"
+}

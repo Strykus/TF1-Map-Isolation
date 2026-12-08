@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\foliage\honeysuckle_col"
+	"$surfaceprop" "default"
+	"$alphatest"			1
+	"$alpha"				1
+	"$nocull"               1	
+}

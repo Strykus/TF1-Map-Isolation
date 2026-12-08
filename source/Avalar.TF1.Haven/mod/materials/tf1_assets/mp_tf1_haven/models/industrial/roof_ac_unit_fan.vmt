@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\industrial\roof_ac_unit_fan_col"
+	"$surfaceprop" "default"
+}

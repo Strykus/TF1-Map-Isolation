@@ -1,0 +1,68 @@
+{
+  "Name": "Avalar.TF1.Haven",
+  "Version": "1.0.2",
+  "LoadPriority": 200,
+  "RequiredOnClient": true,
+  "Description": "Titanfall 1 port of the map Haven in Titanfall 2",
+  "Scripts": [
+    {
+      "Path": "lobby/sh_mp_tf1_haven.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "TF1Port_mp_tf1_haven_Register"
+      },
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_haven_Register"
+      }
+    },
+    {
+      "Path": "sh_mp_tf1_haven_precache_props.nut",
+      "RunOn": "MP && ( CLIENT || SERVER )",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_haven_PrecacheProps"
+      },
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_haven_PrecacheProps"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_haven_lighting.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_haven_Init",
+        "Destroy": "TF1Port_mp_tf1_haven_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_haven_lifecycle.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_haven_ServerInit"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_haven_evac.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Evac_mp_tf1_haven_Init"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_haven_sky.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1HavenSky_Init"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_haven_ctf.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Haven_CTFInit"
+      }
+    }
+  ],
+  "Localisation": [
+    "resource/names_mp_tf1_haven_%language%.txt"
+  ]
+}

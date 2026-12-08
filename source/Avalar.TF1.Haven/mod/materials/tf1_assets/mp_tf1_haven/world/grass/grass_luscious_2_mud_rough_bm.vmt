@@ -1,0 +1,44 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$blendmodulatetexture" "world\mud\mud_grass_01_bm"
+	"$surfaceprop" "grass"
+	"$basetexture" "world\grass\grass_luscious_col"
+	"$bumpmap" "world\grass\grass_luscious_nml"
+	"$specularboost" ".5"
+	"$reflectiontint" "world\grass\grass_luscious_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\grass\grass_luscious_exp"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.2 0.2 0.2]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "dirt"
+	"$basetexture2" "world\mud\mud_rough_w_rocks_col"
+	"$bumpmap2" "world\mud\mud_rough_w_rocks_nml"
+	"$specularboost2" ".5"
+	"$reflectiontint2" "world\mud\mud_rough_w_rocks_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\mud\mud_rough_w_rocks_exp"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.1 0.1 0.1]"
+	"$speculartint2" "[1 1 1]"
+	
+}

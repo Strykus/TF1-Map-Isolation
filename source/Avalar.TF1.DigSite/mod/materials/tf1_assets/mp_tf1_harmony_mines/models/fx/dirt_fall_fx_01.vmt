@@ -1,0 +1,80 @@
+"UnlitTexture"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+	"$godray" "0"
+	"$godrayMinFadeDist" "90"
+	"$godrayMaxFadeDist" "100"
+
+	"$surfaceprop" "water"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/water/waterfall_small_01_col"
+	"$translucent" "1"
+
+
+	"%tooltexture" "world\water\foam_scroller01_tool"
+	
+	$scrolling_rate "1.0"
+	$scrolling_angle "-90"
+	
+	"Proxies"
+	{
+	
+		"TextureScroll"
+		{
+			"texturescrollvar" "$BASETEXTURETRANSFORM"
+			"texturescrollrate" $scrolling_rate
+			"texturescrollangle" $scrolling_angle
+		}
+	
+	
+	
+	}
+}
+//"VertexLitGeneric"
+//{
+//	"$nocull" "1"
+//	"$vertexcolor" "1"
+//	"$vertcoloristint" "1"
+//	"$vertexalpha" "1"
+//
+//	"$surfaceprop" "dirt"
+//	"$basetexture" "world\water\waterfall_small_01_col"
+//	//"$bumpmap" "world\water\waterfall_small_01_nml"
+//	"$translucent" "1"
+//	"$envmap" "env_cubemap"
+//	"$reflectiontint" "world\water\waterfall_small_01_spc"
+//	"$reflectiontintcolor" "1"
+//	"$fresnelamount" "1"
+//	"$fresnelintensity" "1"
+//	"$fresnelcurvesharpness" "0.01"
+//	"$envmapfresnel" "1"
+//	"$envmapLambertian" "2"
+//	"$envmaptint" "[0.3 0.3 0.3]"
+//	"$EnvmapSharpnessBias" "1"
+//	//"$specularboost" "50"
+//	"$speculartint" "[1 1 1]"
+//	"$shininess" "world\water\waterfall_small_01_exp"
+//	//Start of freehand input from reVaMpT//
+//
+//	"%tooltexture" "world\water\foam_scroller01_tool"
+//	
+//	$scrolling_rate "1.5"
+//	$scrolling_angle "-90"
+//	
+//	"Proxies"
+//	{
+//	
+//		"TextureScroll"
+//		{
+//			"texturescrollvar" "$BASETEXTURETRANSFORM"
+//			"texturescrollrate" $scrolling_rate
+//			"texturescrollangle" $scrolling_angle
+//		}
+//	
+//	
+//	
+//	}
+//}

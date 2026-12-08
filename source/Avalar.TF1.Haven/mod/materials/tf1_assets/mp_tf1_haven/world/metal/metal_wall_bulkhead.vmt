@@ -1,0 +1,9 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "world\metal\metal_wall_bulkhead_col"
+	"$bumpmap" "world\metal\metal_wall_bulkhead_nml"
+}

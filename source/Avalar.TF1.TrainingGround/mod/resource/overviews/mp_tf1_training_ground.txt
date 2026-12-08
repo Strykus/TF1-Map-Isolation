@@ -1,0 +1,14 @@
+"mp_tf1_training_ground"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_training_ground
+ }
+ pos_x -4804
+ pos_y 5026
+ scale 10.000
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}

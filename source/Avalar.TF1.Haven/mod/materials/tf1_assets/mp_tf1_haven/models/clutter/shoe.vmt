@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\clutter\shoe_col"
+	"$bumpmap" "models\clutter\shoe_nml"
+	"$surfaceprop" "default"
+	
+	
+}

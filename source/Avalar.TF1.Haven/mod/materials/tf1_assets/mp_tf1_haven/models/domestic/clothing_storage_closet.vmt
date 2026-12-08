@@ -1,0 +1,21 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "Wood_Box"
+	"$basetexture" "models\domestic\clothing_storage_closet_col"
+	"$bumpmap" "models\domestic\clothing_storage_closet_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\domestic\clothing_storage_closet_spc"
+	"$reflectiontintshininess" "models\domestic\clothing_storage_closet_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2.13"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$EnvmapSharpnessBias" "1"
+	"$specularboost" "1.25"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\domestic\clothing_storage_closet_exp"
+}

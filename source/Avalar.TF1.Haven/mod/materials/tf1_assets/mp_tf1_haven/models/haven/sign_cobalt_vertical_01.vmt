@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/haven/sign_cobalt_vertical_01_col"
+	"$selfillum" "1"
+	"$selfillummask" "tf1_assets/mp_tf1_haven/models/haven/sign_cobalt_vertical_01_ilm"
+	//Start of freehand input from reVaMpT//
+
+	"Proxies"
+	{
+		//flicker
+		"UniformNoise"
+		{
+			"minVal" 0.65
+			"maxVal" 1
+			"resultVar" "$selfIllumTint"
+		}
+	}
+	
+	
+}

@@ -1,0 +1,48 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$blendmodulatetexture" "world\floors\concrete_ground_parking_bm"
+	"$surfaceprop" "concrete"
+	"$basetexture" "world\haven\floors\concrete_ground_parking_col"
+	"$bumpmap" "world\haven\floors\concrete_ground_parking_nml"
+	"$specularboost" "1"
+	"$reflectiontint" "world\haven\floors\concrete_ground_parking_spc"
+	"$reflectiontintshininess" "world\haven\floors\concrete_ground_parking_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "-.5"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\haven\floors\concrete_ground_parking_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.25 0.25 0.25]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "concrete"
+	"$basetexture2" "world\haven\floors\concrete_ground_parking_dark_col"
+	"$bumpmap2" "world\haven\floors\concrete_ground_parking_nml"
+	"$specularboost2" "1"
+	"$reflectiontint2" "world\haven\floors\concrete_ground_parking_spc"
+	"$reflectiontintshininess2" "world\haven\floors\concrete_ground_parking_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\haven\floors\concrete_ground_parking_exp"
+	"$envmapLightScale2" ".95"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.25 0.25 0.25]"
+	"$speculartint2" "[1 1 1]"
+	
+}

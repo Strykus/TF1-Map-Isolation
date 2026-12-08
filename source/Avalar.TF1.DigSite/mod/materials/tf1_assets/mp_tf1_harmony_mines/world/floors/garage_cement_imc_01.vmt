@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/floors/garage_cement_imc_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/world/floors/garage_cement_imc_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/world/floors/garage_cement_imc_01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_harmony_mines/world/floors/garage_cement_imc_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "0.9"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "2"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\floors\garage_cement_IMC_01_exp"
+	"$envmaplightscale" ".95"
+	"$detailnormal" "tf1_assets/mp_tf1_harmony_mines/world/detail/concrete_03_dm_nml"
+	"$detailnormalmode" "1"
+	"$detailscale" "3"
+}

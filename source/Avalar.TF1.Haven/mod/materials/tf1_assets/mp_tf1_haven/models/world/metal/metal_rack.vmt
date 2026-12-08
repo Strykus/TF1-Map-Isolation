@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "world\metal\metal_rack_col"
+	"$bumpmap" "world\metal\metal_rack_nml"
+	"$surfaceprop" "metal"
+	
+	"$alphatest"			1
+	"$alpha"				1
+	"$nocull"               1
+
+}

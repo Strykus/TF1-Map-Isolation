@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "models\domestic\glass_coffee_table_top_col"
+	"$bumpmap" "models\domestic\glass_coffee_table_top_nml"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\domestic\glass_coffee_table_top_spc"
+	"$reflectiontintshininess" "models\domestic\glass_coffee_table_top_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "-.8"
+	"$specularboost" "1.2"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\domestic\glass_coffee_table_top_exp"
+}

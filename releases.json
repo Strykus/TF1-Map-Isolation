@@ -1,0 +1,17 @@
+{
+  "Avalar.TF1.DigSite": {
+    "Version": "1.0.4",
+    "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Dig_Site-1.0.4.zip",
+    "Checksum": "b0e58cb5ca2f5d9092e523d2f4bf67571d3b0737dfadbe0df84bb4a3e8150077"
+  },
+  "Avalar.TF1.Haven": {
+    "Version": "1.0.2",
+    "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_Haven-1.0.2.zip",
+    "Checksum": "5755cafd14d14fc678c68abd0d69d91ff754f312bdd3adb8991ac941b567de87"
+  },
+  "Avalar.TF1.TrainingGround": {
+    "Version": "1.0.4",
+    "DownloadLink": "https://gcdn.thunderstore.io/live/repository/packages/Avalar-TF1_TrainingGround-1.0.4.zip",
+    "Checksum": "ff6c5fa920355637e749ac4e0110e2b8b8b6afb24d862a39aa7eedab123ac09e"
+  }
+}

@@ -1,0 +1,10 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/tools/toolsclip_grate"
+	//"srgb?$basetexture" "tools/toolsclip_grate"
+	"$translucent" "1"
+	"%compilenodraw" 1
+	"%compilepassbullets" 1
+	"$surfaceprop" "metal"
+	"%keywords" "tools"
+}

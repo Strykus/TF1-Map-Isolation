@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/imc_base/missile_imc_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/imc_base/missile_imc_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/models/imc_base/missile_imc_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/models/imc_base/missile_imc_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.270588235294118 0.270588235294118 0.270588235294118]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[0.2705882 0.2705882 0.2705882]"
+	"$shininess" "models\IMC_base\missile_imc_exp"
+	"$rimlight" "1"
+	"$rimlighttint" "[1 1 1]"
+	"$rimlightintensity" "1"
+}

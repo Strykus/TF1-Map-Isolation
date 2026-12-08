@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "metalpanel"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/metal/corrugated_metal_interior_02_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/metal/corrugated_metal_interior_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/metal/corrugated_metal_interior_02_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/world/metal/corrugated_metal_interior_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$EnvmapSharpnessBias" "-1"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\metal\corrugated_metal_interior_02_exp"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\lamps\light_wall_industrial_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\lamps\light_wall_industrial_nml"
+}

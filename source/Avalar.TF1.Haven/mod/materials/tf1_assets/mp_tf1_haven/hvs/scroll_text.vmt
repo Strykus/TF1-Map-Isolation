@@ -1,0 +1,17 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/hvs/screens/scroll_text_col"
+	//"$selfillum" "1"
+	"$translucent" "1"
+	"$surfaceprop" "default"
+	
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"textureScrollVar" "$basetexturetransform"
+			"textureScrollRate" .50
+			"textureScrollAngle" 90
+		}
+	}
+}

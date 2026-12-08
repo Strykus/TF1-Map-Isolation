@@ -1,0 +1,19 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/metal/metal_steel_raw_roof_trim01_col"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/world/metal/metal_steel_raw_roof_trim01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_harmony_mines/world/metal/metal_steel_raw_roof_trim01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.25 0.25 0.25]"
+	"$EnvmapSharpnessBias" "-4"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\metal\metal_steel_raw_roof_trim01_exp"
+}

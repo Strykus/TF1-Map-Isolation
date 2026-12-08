@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/industrial/generator_gas_portable_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/industrial/generator_gas_portable_nml"
+}

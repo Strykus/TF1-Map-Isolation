@@ -1,0 +1,35 @@
+"UnlitTexture"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+	"$godray" "0"
+	"$godrayMinFadeDist" "90"
+	"$godrayMaxFadeDist" "100"
+
+	"$surfaceprop" "water"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/water/waterfall_fountain_02_col"
+	"$translucent" "1"
+
+
+	"%tooltexture" "world\water\foam_scroller01_tool"
+	
+	$scrolling_rate "0.5"
+	$scrolling_angle "-90"
+	
+	"Proxies"
+	{
+	
+		"TextureScroll"
+		{
+			"texturescrollvar" "$BASETEXTURETRANSFORM"
+			"texturescrollrate" $scrolling_rate
+			"texturescrollangle" $scrolling_angle
+		}
+	
+	
+	
+	}
+}

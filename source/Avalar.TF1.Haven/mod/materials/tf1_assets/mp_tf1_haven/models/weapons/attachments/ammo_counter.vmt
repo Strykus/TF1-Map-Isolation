@@ -1,0 +1,12 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "Models\Weapons\attachments\ammo_counter_col"
+	"$bumpmap" "Models\Weapons\attachments\ammo_counter_nml"
+	"$rimlight" "1"
+	"$rimlighttint" "[1 1 1]"
+	"$rimlightintensity" "2"
+}

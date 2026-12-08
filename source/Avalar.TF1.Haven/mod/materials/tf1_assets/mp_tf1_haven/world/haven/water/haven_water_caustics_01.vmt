@@ -1,0 +1,31 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"UnlitTexture"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$additive" "1"
+	"$nodecal" "1"
+
+	"$surfaceprop" "water"
+	"$basetexture" "tf1_port/mp_tf1_haven/water/caustic_01_col"
+	//Start of freehand input from reVaMpT//
+
+	$scrolling_rate ".1"
+	$scrolling_angle "0"
+	
+	"Proxies"
+	{
+	
+	"TextureScroll"
+	{
+	"texturescrollvar" "$BASETEXTURETRANSFORM"
+	"texturescrollrate" $scrolling_rate
+	"texturescrollangle" $scrolling_angle
+	}
+	
+	
+	
+	}
+}

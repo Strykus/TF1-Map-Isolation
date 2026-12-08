@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nocull" "1"
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+
+	"$surfaceprop" "foliage"
+	"$basetexture" "models\foliage\brute_leaves_col"
+	"$bumpmap" "models\foliage\brute_leaves_nml"
+	"$alphatest" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\foliage\brute_leaves_spc"
+	"$reflectiontintshininess" "models\foliage\brute_leaves_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "1.88"
+	"$envmaptint" "[0.6 0.6 0.6]"
+	"$EnvmapSharpnessBias" "-1"
+	"$specularboost" "1.0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\foliage\brute_leaves_exp"
+}

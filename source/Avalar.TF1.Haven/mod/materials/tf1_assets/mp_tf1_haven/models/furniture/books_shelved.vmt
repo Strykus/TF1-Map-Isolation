@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\furniture\books_shelved_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\furniture\books_shelved_nml"
+}

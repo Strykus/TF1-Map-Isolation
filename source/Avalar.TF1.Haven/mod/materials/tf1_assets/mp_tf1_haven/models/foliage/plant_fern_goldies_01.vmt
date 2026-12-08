@@ -1,0 +1,28 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nocull" "1"
+	"$vertexcolor" "1"
+	"$vertexalpha" "1"
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+
+	"$surfaceprop" "foliage"
+	"$basetexture" "models\foliage\plant_fern_goldies_01_mip0"
+	"$bumpmap" "models\foliage\plant_fern_goldies_01_nml"
+	"$alphatest" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\foliage\plant_fern_goldies_01_spc"
+	"$reflectiontintshininess" "models\foliage\plant_fern_goldies_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".5"
+	"$fresnelcurvesharpness" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "1.63"
+	"$envmaptint" "[0.75 0.75 0.75]"
+	"$EnvmapSharpnessBias" "-1"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\foliage\plant_fern_goldies_01_exp"
+}

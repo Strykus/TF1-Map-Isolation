@@ -1,0 +1,41 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "world\concrete\concrete_floor_cracks03_bm"
+	"$surfaceprop" "plastic"
+	"$basetexture" "world\walls\building_walls_white_plastic_cracked01_col"
+	"$bumpmap" "world\walls\building_walls_white_plastic_cracked01_nml"
+	"$specularboost" "1"
+	"$reflectiontint" "world\walls\building_walls_white_plastic_cracked01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "0"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "1.7"
+	"$shininess" "world\walls\building_walls_white_plastic_cracked01_exp"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "plastic"
+	"$basetexture2" "world\walls\building_walls_white_plastic_col"
+	"$bumpmap2" "world\walls\building_walls_white_plastic_nml"
+	"$specularboost2" "2.5"
+	"$reflectiontint2" "world\walls\building_walls_white_plastic_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "0"
+	"$fresnelintensity2" ".2"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\walls\building_walls_white_plastic_exp"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[1 1 1]"
+	"$speculartint2" "[1 1 1]"
+	
+}

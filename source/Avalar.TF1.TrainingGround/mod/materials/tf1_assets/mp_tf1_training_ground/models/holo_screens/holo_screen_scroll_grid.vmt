@@ -1,0 +1,16 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/holo_screens/wallscreen_scroll_grid_col"
+    "$alphatest" "1"
+	"$surfaceprop" "default"
+	
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"textureScrollVar" "$basetexturetransform"
+			"textureScrollRate" 1.00
+			"textureScrollAngle" 90
+		}
+	}
+}

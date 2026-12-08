@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/containers/gas_tank_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/models/containers/gas_tank_nml"
+}

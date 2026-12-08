@@ -1,0 +1,11 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$nocull" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/metal/scaffold_tech_grid_alpha_col"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/world/metal/scaffold_tech_grid_alpha_nml"
+	"$alphatest" "1"
+}

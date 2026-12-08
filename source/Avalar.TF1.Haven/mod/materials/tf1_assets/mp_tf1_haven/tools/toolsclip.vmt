@@ -1,0 +1,9 @@
+"UnlitTexture"
+{
+	"$translucent" 1
+	"$basetexture" "tf1_assets/mp_tf1_haven/tools/toolsclip"
+	//"srgb?$basetexture" "tools/toolsclip-dx10"
+	"%compileclip" 1
+	"$surfaceprop" "default_silent"
+	"%keywords" "tools"
+}

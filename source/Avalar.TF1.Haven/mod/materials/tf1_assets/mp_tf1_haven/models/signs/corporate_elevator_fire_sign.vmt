@@ -1,0 +1,20 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "tile"
+	"$basetexture" "models\signs\corporate_elevator_fire_sign_col"
+	"$bumpmap" "models\signs\corporate_elevator_fire_sign_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\signs\corporate_elevator_fire_sign_spc"
+	"$reflectiontintshininess" "models\signs\corporate_elevator_fire_sign_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.75 0.75 0.75]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\signs\corporate_elevator_fire_sign_exp"
+}

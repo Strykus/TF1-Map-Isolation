@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_bottom_col"
+	"$bumpmap" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_bottom_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_bottom_spc"
+	"$reflectiontintshininess" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_bottom_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "1.78"
+	"$envmaptint" "[0.870588235294118 0.882352941176471 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[0.8705882 0.8823529 1]"
+	"$shininess" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_bottom_exp"
+}

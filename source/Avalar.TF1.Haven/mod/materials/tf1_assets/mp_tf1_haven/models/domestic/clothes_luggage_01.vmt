@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "carpet"
+	"$basetexture" "models\domestic\clothes_luggage_01_col"
+	"$bumpmap" "models\domestic\clothes_luggage_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\domestic\luggage_01_512_spc"
+	"$reflectiontintshininess" "models\domestic\luggage_01_512_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\domestic\luggage_01_512_exp"
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\clutter\clutter_chocobombs_bag_col"
+	"$bumpmap" "models\clutter\clutter_chocobombs_bag_nml"
+	"$surfaceprop" "default"
+		
+}

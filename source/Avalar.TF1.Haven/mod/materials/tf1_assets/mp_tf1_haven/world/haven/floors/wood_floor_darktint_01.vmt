@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "wood"
+	"$basetexture" "world\haven\floors\wood_floor_darktint_01_col"
+	"$bumpmap" "world\haven\floors\wood_floor_darktint_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\haven\floors\wood_floor_darktint_01_spc"
+	"$reflectiontintshininess" "world\haven\floors\wood_floor_darktint_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "5"
+	"$fresnelcurvesharpness" "0.05"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2.27"
+	"$envmaptint" "[0.1 0.1 0.1]"
+	"$EnvmapSharpnessBias" "-3"
+	"$specularboost" "0.5"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\haven\floors\wood_floor_darktint_01_exp"
+	"$envmaplightscale" ".95"
+}

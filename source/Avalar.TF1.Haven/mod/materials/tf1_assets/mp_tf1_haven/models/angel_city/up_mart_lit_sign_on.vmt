@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "plastic"
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/angel_city/up_mart_lit_sign_on_col"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_haven/models/angel_city/up_mart_lit_sign_on_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_haven/models/angel_city/up_mart_lit_sign_on_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.4 0.4 0.4]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininessoverridevalue" "200"
+	"$selfillum" "1"
+	"$selfillummask" "tf1_assets/mp_tf1_haven/models/angel_city/up_mart_lit_sign_on_ilm"
+	"$selfillumtint" "[0.3 0.3 0.3]"
+}

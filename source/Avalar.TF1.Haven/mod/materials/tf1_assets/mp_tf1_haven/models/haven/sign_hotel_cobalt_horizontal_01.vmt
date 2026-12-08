@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$additive" "1"
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/haven/sign_hotel_cobalt_horizontal_01_col"
+	"$selfillum" "1"
+	"$selfillummask" "tf1_assets/mp_tf1_haven/models/haven/sign_hotel_cobalt_horizontal_01_ilm"
+	//Start of freehand input from reVaMpT//
+
+	"Proxies"
+	{
+		//flicker
+		"UniformNoise"
+		{
+			"minVal" 0.2
+			"maxVal" .75
+			"resultVar" "$selfIllumTint"
+		}
+	}
+	
+}

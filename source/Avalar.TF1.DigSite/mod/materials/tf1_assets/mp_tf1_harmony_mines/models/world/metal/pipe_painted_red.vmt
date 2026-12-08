@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/metal/pipe_painted_red_col"
+	"$surfaceprop" "metal"
+}

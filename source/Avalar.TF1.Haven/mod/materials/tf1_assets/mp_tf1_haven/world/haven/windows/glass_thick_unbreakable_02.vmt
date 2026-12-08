@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "world\haven\windows\glass_thick_unbreakable_02_col"
+	"$bumpmap" "world\haven\windows\glass_thick_unbreakable_02_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\haven\windows\glass_thick_unbreakable_02_spc"
+	"$reflectiontintshininess" "world\haven\windows\glass_thick_unbreakable_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "-3"
+	"$specularboost" ".5"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\haven\windows\glass_thick_unbreakable_02_exp"
+	"$envmaplightscale" ".95"
+}

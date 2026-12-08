@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/metal/metal_park_post_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/metal/metal_park_post_nml"
+}

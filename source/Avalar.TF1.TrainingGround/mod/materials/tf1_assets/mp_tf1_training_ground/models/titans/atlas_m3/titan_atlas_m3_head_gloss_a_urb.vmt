@@ -1,0 +1,26 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/titans/atlas_m3/titan_atlas_m3_head_a_urb_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/titans/atlas_m3/titan_atlas_m3_head_a_urb_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/models/titans/atlas_m3/titan_atlas_m3_head_a_urb_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/models/titans/atlas_m3/titan_atlas_m3_head_a_urb_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.0988235294117647 0.0988235294117647 0.0988235294117647]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "3"
+	"$speculartint" "[0.4941176 0.4941176 0.4941176]"
+	"$shininess" "models\titans\atlas_m3\titan_atlas_m3_head_a_urb_exp"
+	"$rimlight" "1"
+	"$rimlighttint" "[1 1 1]"
+	"$rimlightintensity" "1"
+}

@@ -1,0 +1,20 @@
+"UnlitTwoTexture"
+{
+    "$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/humans/mri/subtle_scanline"
+	"$texture2" "tf1_assets/mp_tf1_harmony_mines/models/holo_screens/wallscreen_mainshape_col"
+	"$surfaceprop" "default"
+	"$nodecal" "1"
+    "$model" "1"
+//   "$ignorez" "1"
+    "$translucent" "1"
+			   
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"textureScrollVar" "$basetexturetransform"
+			"textureScrollRate" 1.00
+			"textureScrollAngle" 90
+		}
+	}
+}

@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "models\industrial\test_tube_col"
+	"$bumpmap" "models\industrial\test_tube_nml"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\industrial\test_tube_spc"
+	"$reflectiontintshininess" "models\industrial\test_tube_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1.5 1.5 1.5]"
+	"$EnvmapSharpnessBias" "1"
+	"$specularboost" "2.3"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\industrial\test_tube_exp"
+}

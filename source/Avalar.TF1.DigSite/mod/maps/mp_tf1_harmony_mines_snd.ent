@@ -1,0 +1,380 @@
+ENTITIES01
+{
+"origin" "-201.98 510.649 444.966"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_1"
+"classname" "ambient_generic"
+}
+{
+"origin" "-372.484 329.922 443.573"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_2"
+"classname" "ambient_generic"
+}
+{
+"origin" "-22.1588 676.836 440.471"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_3"
+"classname" "ambient_generic"
+}
+{
+"origin" "8.77141 735.784 438.486"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_4"
+"classname" "ambient_generic"
+}
+{
+"origin" "-228.961 456.497 446.654"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_5"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4096 673.363 148.835"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_6"
+"classname" "ambient_generic"
+}
+{
+"origin" "-4219.37 334.597 136.129"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_7"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3802.98 -1826.57 223.963"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_8"
+"classname" "ambient_generic"
+}
+{
+"origin" "-3910.92 -2170.09 230.78"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_9"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2105.28 -3649.26 706.81"
+"soundName" "DigSite_Emit_Fan"
+"targetname" "DigSite_Emit_Fan_ambient_generic_02"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2303.48 -3648.23 705.751"
+"soundName" "DigSite_Emit_Fan"
+"targetname" "DigSite_Emit_Fan_ambient_generic_1"
+"classname" "ambient_generic"
+}
+{
+"origin" "251.654 490.762 444.742"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_10"
+"classname" "ambient_generic"
+}
+{
+"origin" "223.821 436.015 437.812"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_11"
+"classname" "ambient_generic"
+}
+{
+"origin" "-741.445 -1118.81 594.825"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_12"
+"classname" "ambient_generic"
+}
+{
+"origin" "-799.835 -1119.46 594.522"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_13"
+"classname" "ambient_generic"
+}
+{
+"origin" "-742.441 -1627.15 595.81"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_14"
+"classname" "ambient_generic"
+}
+{
+"origin" "-741.438 -1372.52 596.289"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_15"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1214.18 -2615.02 688.651"
+"soundName" "DigSite_Emit_RotatingDrum"
+"targetname" "DigSite_Emit_RotatingDrum_ambient_generic_01"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1671.82 -2355.4 580.979"
+"soundName" "DigSite_Emit_Console"
+"targetname" "DigSite_Emit_Console_ambient_generic_16"
+"classname" "ambient_generic"
+}
+{
+"origin" "-849.757 1065.93 339.386"
+"soundName" "DigSite_Emit_Steam_Large"
+"targetname" "DigSite_Emit_Steam_ambient_generic_01"
+"classname" "ambient_generic"
+}
+{
+"origin" "-929.075 1080.71 338.845"
+"soundName" "DigSite_Emit_Steam_Large"
+"targetname" "DigSite_Emit_Steam_ambient_generic_2"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1735.12 1045.77 294.156"
+"soundName" "DigSite_Emit_Steam_Large"
+"targetname" "DigSite_Emit_Steam_ambient_generic_3"
+"classname" "ambient_generic"
+}
+{
+"origin" "-1764.98 464.508 450.882"
+"soundName" "DigSite_Emit_Steam_Large"
+"targetname" "DigSite_Emit_Steam_ambient_generic_4"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2021.48 454.041 411.351"
+"soundName" "DigSite_Emit_Steam_Large"
+"targetname" "DigSite_Emit_Steam_ambient_generic_5"
+"classname" "ambient_generic"
+}
+{
+"origin" "-2848.25 1826.37 346.599"
+"soundName" "DigSite_Emit_Steam_Large"
+"targetname" "DigSite_Emit_Steam_ambient_generic_6"
+"classname" "ambient_generic"
+}
+{
+"origin" "-617.099 -1291.64 368.223"
+"soundName" "DigSite_Emit_Steam_Large"
+"targetname" "DigSite_Emit_Steam_ambient_generic_7"
+"classname" "ambient_generic"
+}
+{
+"origin" "1332.06 -2519.59 -60.0004"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_1"
+"classname" "ambient_generic"
+}
+{
+"origin" "1418.23 -2639.44 -65.9979"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_2"
+"classname" "ambient_generic"
+}
+{
+"origin" "1260.45 -2631.69 -65.9985"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_3"
+"classname" "ambient_generic"
+}
+{
+"origin" "1237.08 -2775.72 -58.9978"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_4"
+"classname" "ambient_generic"
+}
+{
+"origin" "1491.43 -2782.05 -66.0024"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_5"
+"classname" "ambient_generic"
+}
+{
+"origin" "1448.04 -2918.32 -63.9977"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_6"
+"classname" "ambient_generic"
+}
+{
+"origin" "1470 -3077.67 -64.0029"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_7"
+"classname" "ambient_generic"
+}
+{
+"origin" "1228.71 -2944.09 -63.9993"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_8"
+"classname" "ambient_generic"
+}
+{
+"origin" "1468.05 -3213.44 -64.003"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_9"
+"classname" "ambient_generic"
+}
+{
+"origin" "1182.94 -3143.2 -64.0028"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_10"
+"classname" "ambient_generic"
+}
+{
+"origin" "1447.02 -3376.54 -63.9957"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_11"
+"classname" "ambient_generic"
+}
+{
+"origin" "1469.98 -3529.8 -64.0025"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_12"
+"classname" "ambient_generic"
+}
+{
+"origin" "1141.98 -3291.63 -63.9975"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_13"
+"classname" "ambient_generic"
+}
+{
+"origin" "1111.62 -3408.17 -63.9997"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_14"
+"classname" "ambient_generic"
+}
+{
+"origin" "1041.57 -3546.62 -64.001"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_15"
+"classname" "ambient_generic"
+}
+{
+"origin" "946.335 -3694.13 -61.0015"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_16"
+"classname" "ambient_generic"
+}
+{
+"origin" "857.829 -3831.27 -60.9946"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_17"
+"classname" "ambient_generic"
+}
+{
+"origin" "847.411 -4092.09 -62.0011"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_18"
+"classname" "ambient_generic"
+}
+{
+"origin" "789.746 -4266.2 -63.9998"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_19"
+"classname" "ambient_generic"
+}
+{
+"origin" "1506.88 -3702.67 -64.0042"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_20"
+"classname" "ambient_generic"
+}
+{
+"origin" "739.016 -4461.99 -63.9903"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_21"
+"classname" "ambient_generic"
+}
+{
+"origin" "708.943 -4704.73 -63.9973"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_22"
+"classname" "ambient_generic"
+}
+{
+"origin" "684.315 -4886.33 -64.0025"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_23"
+"classname" "ambient_generic"
+}
+{
+"origin" "860.675 -4867.02 -64.0044"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_24"
+"classname" "ambient_generic"
+}
+{
+"origin" "1095.58 -4889.47 -62.0083"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_25"
+"classname" "ambient_generic"
+}
+{
+"origin" "1297.55 -4845.5 -62.0098"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_26"
+"classname" "ambient_generic"
+}
+{
+"origin" "1416.11 -4665.73 -62.006"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_27"
+"classname" "ambient_generic"
+}
+{
+"origin" "1487.09 -4471.78 -62.0011"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_28"
+"classname" "ambient_generic"
+}
+{
+"origin" "1451.79 -4210.12 -60.9926"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_29"
+"classname" "ambient_generic"
+}
+{
+"origin" "1365 -3740.32 -64.0055"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_30"
+"classname" "ambient_generic"
+}
+{
+"origin" "1113.48 -3774.71 -61.0013"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_31"
+"classname" "ambient_generic"
+}
+{
+"origin" "1112.14 -4025.28 -60.9986"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_32"
+"classname" "ambient_generic"
+}
+{
+"origin" "1337.09 -4071.7 -61.005"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_33"
+"classname" "ambient_generic"
+}
+{
+"origin" "1110.32 -4416.41 -61.9941"
+"soundName" "DigSite_Emit_LappingWater_v2"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_34"
+"classname" "ambient_generic"
+}
+{
+"origin" "917.972 -4454.28 -61.9912"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_35"
+"classname" "ambient_generic"
+}
+{
+"origin" "1287.02 -4329.68 -61.9952"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_36"
+"classname" "ambient_generic"
+}
+{
+"origin" "1269.37 -3503.54 -64.0038"
+"soundName" "DigSite_Emit_LappingWater_v1"
+"targetname" "DigSite_Emit_LappingWater_ambient_generic_37"
+"classname" "ambient_generic"
+}
+ 

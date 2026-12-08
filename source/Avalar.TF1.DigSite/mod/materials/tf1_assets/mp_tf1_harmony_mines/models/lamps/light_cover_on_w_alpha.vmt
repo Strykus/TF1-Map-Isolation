@@ -1,0 +1,9 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/lamps/light_cover_on_w_alpha_col"
+	"$translucent" "1"
+}

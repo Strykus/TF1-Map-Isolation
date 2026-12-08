@@ -1,0 +1,14 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$nocull" "1"
+	"$decal" "1"
+	"$decalscale" ".25"
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/signs/graffiti/building_head_large_02_col"
+	"$translucent" "1"
+}

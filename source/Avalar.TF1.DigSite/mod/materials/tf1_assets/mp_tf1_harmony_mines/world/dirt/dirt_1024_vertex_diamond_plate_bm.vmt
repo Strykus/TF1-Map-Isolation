@@ -1,0 +1,26 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_harmony_mines/world/metal/metal_diamond_plate_large_clean_bm"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/dirt/dirt_1024_vertex_col"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/world/dirt/dirt_1024_vertex_nml"
+	"$specularboost" "1"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/world/dirt/dirt_1024_vertex_spc"
+	"$shininess" "world\dirt\dirt_1024_vertex_exp"
+	
+
+	"$specularboost2" "1"
+	"$surfaceprop2" "metal"
+	"$basetexture2" "tf1_assets/mp_tf1_harmony_mines/world/metal/metal_diamond_plate_large_clean_col"
+	"$bumpmap2" "tf1_assets/mp_tf1_harmony_mines/world/metal/metal_diamond_plate_large_clean_nml"
+	"$reflectiontint2" "tf1_assets/mp_tf1_harmony_mines/world/metal/metal_diamond_plate_large_clean_spc"
+	"$shininess2" "world\metal\metal_diamond_plate_large_clean_exp"
+	
+	//Start of freehand input from reVaMpT//
+
+	
+	//"$envmaplightscale" ".9"
+		
+}

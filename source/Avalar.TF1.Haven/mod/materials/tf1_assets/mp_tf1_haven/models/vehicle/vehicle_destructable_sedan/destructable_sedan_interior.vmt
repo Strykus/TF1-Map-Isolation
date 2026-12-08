@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "carpet"
+	"$basetexture" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_interior_col"
+	"$bumpmap" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_interior_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_interior_spc"
+	"$reflectiontintshininess" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_interior_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".8"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "3"
+	"$envmaptint" "[0.933333333333333 0.933333333333333 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[0.9333333 0.9333333 1]"
+	"$shininess" "models\vehicle\vehicle_destructable_sedan\destructable_sedan_interior_exp"
+}

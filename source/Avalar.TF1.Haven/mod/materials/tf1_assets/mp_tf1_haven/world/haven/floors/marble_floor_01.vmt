@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "stone"
+	"$basetexture" "world\haven\floors\marble_floor_01_col"
+	"$bumpmap" "world\haven\floors\marble_floor_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\haven\floors\marble_floor_01_spc"
+	"$reflectiontintshininess" "world\haven\floors\marble_floor_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "0"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$EnvmapSharpnessBias" "-1"
+	"$specularboost" "0.5"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\haven\floors\marble_floor_01_exp"
+	"$envmaplightscale" ".95"
+}

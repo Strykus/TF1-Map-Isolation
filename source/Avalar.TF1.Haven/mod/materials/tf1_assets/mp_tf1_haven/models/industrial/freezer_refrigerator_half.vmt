@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\industrial\freezer_refrigerator_half_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\industrial\freezer_refrigerator_half_nml"
+}

@@ -1,0 +1,28 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$decal" "1"
+	"$decalscale" ".25"
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/haven/grotto_spa_sign_relax_01_col"
+	"$translucent" "1"
+	"$selfillum" "1"
+	"$selfillummask" "tf1_assets/mp_tf1_haven/models/haven/grotto_spa_sign_relax_01_col"
+	"$selfillumtint" "[3.701961 4 3.984314]"
+	//Start of freehand input from reVaMpT//
+
+	"Proxies"
+	{
+		//flicker
+		"UniformNoise"
+		{
+			"minVal" 0.65
+			"maxVal" 1
+			"resultVar" "$selfIllumTint"
+		}
+	}
+	
+	
+}

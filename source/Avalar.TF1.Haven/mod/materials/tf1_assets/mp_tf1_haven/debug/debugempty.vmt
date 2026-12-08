@@ -1,0 +1,8 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/debug/debugempty"
+	"$model" 1
+
+	// If this is used for decals, make it somewhat small...
+	"$decalscale" 0.05
+}

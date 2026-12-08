@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "map": "mp_tf1_training_ground",
+  "events": {
+    "amb_trainingground_emitter_fan": {
+      "nativeEvent": "amb_trainingground_emitter_fan",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_trainingground_ext_global": {
+      "nativeEvent": "amb_trainingground_ext_global",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_trainingground_fire_medium": {
+      "nativeEvent": "amb_trainingground_fire_medium",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_trainingground_fire_small": {
+      "nativeEvent": "amb_trainingground_fire_small",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_trainingground_int_closedroom": {
+      "nativeEvent": "amb_trainingground_int_closedroom",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_trainingground_int_halfopen": {
+      "nativeEvent": "amb_trainingground_int_halfopen",
+      "gainDB": 0.0,
+      "enabled": true
+    },
+    "amb_trainingground_int_smallroom": {
+      "nativeEvent": "amb_trainingground_int_smallroom",
+      "gainDB": 0.0,
+      "enabled": true
+    }
+  }
+}

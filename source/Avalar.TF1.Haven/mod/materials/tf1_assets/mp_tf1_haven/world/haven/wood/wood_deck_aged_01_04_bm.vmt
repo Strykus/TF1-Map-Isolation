@@ -1,0 +1,47 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "wood"
+	"$basetexture" "world\haven\wood\wood_deck_01_col"
+	"$bumpmap" "world\haven\wood\wood_deck_01_nml"
+	"$specularboost" "1"
+	"$reflectiontint" "world\haven\wood\wood_deck_01_spc"
+	"$reflectiontintshininess" "world\haven\wood\wood_deck_01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "1.25"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\haven\wood\wood_deck_01_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1.5 1.5 1.5]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "wood"
+	"$basetexture2" "world\haven\wood\wood_deck_04_col"
+	"$bumpmap2" "world\haven\wood\wood_deck_04_nml"
+	"$specularboost2" "1"
+	"$reflectiontint2" "world\haven\wood\wood_deck_04_spc"
+	"$reflectiontintshininess2" "world\haven\wood\wood_deck_04_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\haven\wood\wood_deck_04_exp"
+	"$envmapLightScale2" ".95"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[1 1 1]"
+	"$speculartint2" "[1 1 1]"
+	
+}

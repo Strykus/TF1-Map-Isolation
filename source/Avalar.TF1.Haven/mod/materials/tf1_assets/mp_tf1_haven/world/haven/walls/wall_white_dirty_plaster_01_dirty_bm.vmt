@@ -1,0 +1,45 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_haven/world/haven/walls/wall_white_dirty_plaster_01_dirty_bm"
+	"$surfaceprop" "plastic"
+	"$basetexture" "world\haven\walls\wall_white_dirty_plaster_01_col"
+	"$bumpmap" "world\haven\walls\wall_white_dirty_plaster_01_nml"
+	"$specularboost" "1.5"
+	"$reflectiontint" "world\haven\walls\wall_white_dirty_plaster_01_spc"
+	"$reflectiontintshininess" "world\haven\walls\wall_white_dirty_plaster_01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\haven\walls\wall_white_dirty_plaster_01_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1.5 1.5 1.5]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "plaster"
+	"$basetexture2" "world\haven\walls\wall_white_dirty_plaster_01_dirty_col"
+	"$bumpmap2" "world\haven\walls\wall_white_dirty_plaster_01_nml"
+	"$specularboost2" "1.1"
+	"$reflectiontint2" "world\haven\walls\wall_white_dirty_plaster_01_dirty_spc"
+	"$reflectiontintshininess2" "world\haven\walls\wall_white_dirty_plaster_01_dirty_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\haven\walls\wall_white_dirty_plaster_01_dirty_exp"
+	"$envmapLightScale2" ".99"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.75 0.75 0.75]"
+	"$speculartint2" "[1 1 1]"
+	
+}

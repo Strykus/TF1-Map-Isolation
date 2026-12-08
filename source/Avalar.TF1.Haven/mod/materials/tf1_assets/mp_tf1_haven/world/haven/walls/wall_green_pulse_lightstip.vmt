@@ -1,0 +1,34 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_haven/world/haven/walls/wall_green_pulse_lightstip_col"
+	"$selfillum" "1"
+	"$selfillumtint" "[0.4372549 0.5 0.4980392]"
+	//Start of freehand input from reVaMpT//
+
+	$scrolling_rate ".2"
+	$scrolling_angle "90"
+	
+	"Proxies"
+	{
+	
+	"TextureScroll"
+	{
+	"texturescrollvar" "$BASETEXTURETRANSFORM"
+	"texturescrollrate" $scrolling_rate
+	"texturescrollangle" $scrolling_angle
+	}
+		//flicker
+		"UniformNoise"
+		{
+			"minVal" 0.65
+			"maxVal" 1
+			"resultVar" "$selfIllumTint"
+		}
+	}
+	
+	
+}

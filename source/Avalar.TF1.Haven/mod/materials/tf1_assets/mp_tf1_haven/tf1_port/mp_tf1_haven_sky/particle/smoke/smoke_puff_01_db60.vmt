@@ -1,0 +1,19 @@
+"SpriteCard"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/tf1_port/mp_tf1_haven_sky/particle/smoke/smoke_puff_01/smoke_puff_01"
+	$vertexcolor 1
+	$vertexalpha 1
+	$translucent 1
+	//$maxsize .8
+	$startfadesize .9
+	$endfadesize 1.3
+
+	$depthblend 1
+	$depthblendscale 60
+
+
+	$nocull 1
+	
+	$vertexFogAmount 1
+
+}

@@ -1,0 +1,30 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nocull" "1"
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+
+	"$surfaceprop" "foliage"
+	"$basetexture" "models\foliage\tree_palm_fan_leaves_01_col"
+	"$bumpmap" "models\foliage\tree_palm_fan_leaves_01_nml"
+	"$alphatest" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\foliage\tree_palm_fan_leaves_01_spc"
+	"$reflectiontintshininess" "models\foliage\tree_palm_fan_leaves_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".75"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2.36"
+	"$envmaptint" "[0.0392156862745098 0.047843137254902 0.0109803921568627]"
+	"$EnvmapSharpnessBias" "1"
+	"$specularboost" ".6"
+	"$speculartint" "[0.8039216 0.8901961 0.509804]"
+	"$shininess" "models\foliage\tree_palm_fan_leaves_01_exp"
+}

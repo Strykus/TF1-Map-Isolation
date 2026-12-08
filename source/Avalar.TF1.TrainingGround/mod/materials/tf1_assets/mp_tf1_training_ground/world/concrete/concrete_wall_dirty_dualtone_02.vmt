@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_wall_dirty_dualtone_02_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_wall_dirty_dualtone_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_wall_dirty_dualtone_01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_wall_dirty_dualtone_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.3 0.3 0.3]"
+	"$EnvmapSharpnessBias" "1"
+	"$specularboost" "1.25"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\concrete\concrete_wall_dirty_dualtone_01_exp"
+	"$envmaplightscale" ".95"
+}

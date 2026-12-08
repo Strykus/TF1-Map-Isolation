@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\domestic\pizza_box_col_01"
+	"$surfaceprop" "default"
+}

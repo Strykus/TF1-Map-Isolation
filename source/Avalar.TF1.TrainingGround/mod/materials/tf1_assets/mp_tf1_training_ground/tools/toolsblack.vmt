@@ -1,0 +1,7 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/tools/toolsblack"
+	"%compileNoLight" 1
+	"%noportal" 1
+	"%keywords" "tools"
+}

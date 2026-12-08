@@ -1,0 +1,33 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_haven/world/haven/signs/sign_wave_02_col"
+	"$selfillum" "1"
+	//Start of freehand input from reVaMpT//
+
+	$scrolling_rate "0.2"
+	$scrolling_angle "0"
+	
+	    "Proxies"
+	    {
+	    
+	        "TextureScroll"
+	        {
+	            "texturescrollvar" "$BASETEXTURETRANSFORM"
+	            "texturescrollrate" $scrolling_rate
+	            "texturescrollangle" $scrolling_angle
+	        }
+	
+	        //flicker
+	        "UniformNoise"
+	        {
+	            "minVal" 1
+	            "maxVal" 2
+	            "resultVar" "$selfIllumTint"
+	        }
+	    
+	   }
+}

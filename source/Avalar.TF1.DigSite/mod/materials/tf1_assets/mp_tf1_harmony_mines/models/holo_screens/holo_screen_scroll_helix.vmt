@@ -1,0 +1,17 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/holo_screens/wallscreen_scroll_helix_col"
+	//"$selfillum" "1"
+	"$alphatest" "1"
+	"$surfaceprop" "default"
+	
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"textureScrollVar" "$basetexturetransform"
+			"textureScrollRate" 1.00
+			"textureScrollAngle" -90
+		}
+	}
+}

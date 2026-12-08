@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/metal/metal_rusted_white_frame_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/world/metal/metal_rusted_white_frame_nml"
+}

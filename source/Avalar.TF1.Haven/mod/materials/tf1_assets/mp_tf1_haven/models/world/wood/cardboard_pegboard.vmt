@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "world\wood\cardboard_pegboard_col"
+	"$bumpmap" "world\wood\cardboard_pegboard_nml"
+	"$surfaceprop" "Wood_Panel"
+}

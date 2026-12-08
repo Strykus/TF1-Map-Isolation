@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "world\metal\metal_lamp_post_col"
+	"$bumpmap" "world\metal\metal_lamp_post_nml"
+	"$surfaceprop" "metal"
+}

@@ -1,0 +1,8 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/tools/toolsnodraw"
+	"$translucent" 1
+	"%compileNodraw" 1
+	"%keywords" "tools"
+	"$surfaceprop" "brokenglass"
+}

@@ -1,0 +1,21 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_training_ground/world/walls/stucco_patches_bullets_bm"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/walls/stucco_patches_bullets_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/walls/stucco_patches_bullets_nml"
+	"$specularboost" "1"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/walls/stucco_patches_bullets_spc"
+	"$shininess" "world\walls\stucco_patches_bullets_exp"
+	
+
+	"$specularboost2" "1"
+	"$surfaceprop2" "default"
+	"$basetexture2" "tf1_assets/mp_tf1_training_ground/world/walls/stucco_patches_col"
+	"$bumpmap2" "tf1_assets/mp_tf1_training_ground/world/walls/stucco_patches_nml"
+	"$reflectiontint2" "tf1_assets/mp_tf1_training_ground/world/walls/stucco_patches_spc"
+	"$shininess2" "world\walls\stucco_patches_exp"
+	
+}

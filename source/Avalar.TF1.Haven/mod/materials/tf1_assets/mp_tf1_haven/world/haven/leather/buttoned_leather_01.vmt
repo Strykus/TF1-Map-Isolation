@@ -1,0 +1,21 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "cloth"
+	"$basetexture" "world\haven\leather\buttoned_leather_01_col"
+	"$bumpmap" "world\haven\leather\buttoned_leather_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\haven\leather\buttoned_leather_01_spc"
+	"$reflectiontintshininess" "world\haven\leather\buttoned_leather_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2.38"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$EnvmapSharpnessBias" "1"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\haven\leather\buttoned_leather_01_exp"
+	"$envmaplightscale" ".99"
+}

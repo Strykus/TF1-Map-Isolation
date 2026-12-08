@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\domestic\electric_box_city_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\domestic\electric_box_city_nml"
+}

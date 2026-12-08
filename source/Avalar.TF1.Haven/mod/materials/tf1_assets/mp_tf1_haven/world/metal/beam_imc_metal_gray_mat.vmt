@@ -1,0 +1,19 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "world\metal\beam_imc_metal_gray_col"
+	"$bumpmap" "world\metal\beam_imc_metal_gray_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\metal\beam_imc_metal_gray_spc"
+	"$fresnelranges" "[.25 .5 .8]"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.756862745098039 0.756862745098039 0.756862745098039]"
+	"$EnvmapSharpnessBias" "1"
+	"$specularboost" "2"
+	"$speculartint" "[1 1 1]"
+	"$shininessoverridevalue" "1"
+}

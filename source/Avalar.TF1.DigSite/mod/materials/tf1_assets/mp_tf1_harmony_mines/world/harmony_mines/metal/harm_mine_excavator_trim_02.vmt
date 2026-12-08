@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/metal/harm_mine_excavator_trim_02_col"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/metal/harm_mine_excavator_trim_02_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/metal/harm_mine_excavator_trim_02_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/metal/harm_mine_excavator_trim_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.75 0.75 0.75]"
+	"$EnvmapSharpnessBias" "-1"
+	"$specularboost" "3"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\harmony_mines\metal\harm_mine_excavator_trim_02_exp"
+}

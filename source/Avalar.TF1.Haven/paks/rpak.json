@@ -1,0 +1,8 @@
+{
+  "Aliases": {
+    "mp_tf1_haven.rpak": "mp_coliseum.rpak",
+    "mp_tf1_haven_loadscreen.rpak": "mp_tf1_haven_art_loadscreen.rpak"
+  },
+  "mp_tf1_haven_preview.rpak": "^mp_lobby$",
+  "mp_tf1_haven_minimap.rpak": "^mp_tf1_haven$"
+}

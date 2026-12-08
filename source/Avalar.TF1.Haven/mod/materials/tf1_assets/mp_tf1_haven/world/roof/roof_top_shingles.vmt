@@ -1,0 +1,9 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "world\roof\roof_top_shingles_col"
+	"$bumpmap" "world\roof\roof_top_shingles_nml"
+}

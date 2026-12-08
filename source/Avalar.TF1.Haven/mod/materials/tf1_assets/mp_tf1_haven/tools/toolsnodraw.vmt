@@ -1,0 +1,6 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/tools/toolsnodraw"
+	"%compilenodraw" 1
+	"%keywords" "tools"
+}

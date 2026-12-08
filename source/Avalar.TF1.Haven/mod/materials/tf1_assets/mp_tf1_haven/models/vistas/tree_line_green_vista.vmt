@@ -1,0 +1,10 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nocull" "1"
+
+	"$surfaceprop" "default"
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/vistas/tree_line_green_vistas_col"
+	"$alphatest" "1"
+}

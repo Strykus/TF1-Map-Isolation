@@ -1,0 +1,12 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/decal/decals_grime_drips_05_col"
+	"$surfaceprop" "default"
+	
+   "$vertexcolor" "1"
+   "$vertexalpha" "1"
+   "$translucent" 1
+   "$decal" 1
+   "$decalscale" 0.25
+   	"$alphatest"			1
+}

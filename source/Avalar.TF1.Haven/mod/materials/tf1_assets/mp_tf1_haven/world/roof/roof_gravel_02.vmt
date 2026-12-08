@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "gravel"
+	"$basetexture" "world\roof\roof_gravel_02_col"
+	"$bumpmap" "world\roof\roof_gravel_02_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\roof\roof_gravel_02_spc"
+	"$reflectiontintshininess" "world\roof\roof_gravel_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.25 0.25 0.25]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" ".5"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\roof\roof_gravel_02_exp"
+	"$envmaplightscale" ".99"
+}

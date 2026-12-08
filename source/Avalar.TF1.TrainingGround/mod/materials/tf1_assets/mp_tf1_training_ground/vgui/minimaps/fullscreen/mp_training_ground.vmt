@@ -1,0 +1,19 @@
+"UnlitTwoTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/ui/menu/spectator/spectatorhudassets/spectator_map_mask"
+	"$Texture2" "tf1_assets/mp_tf1_training_ground/overviews/mp_training_ground"
+
+	"$translucent" "1"
+	"$vertexcolor" "1"
+	"$vertexalpha" "1"
+	"$ignorez"     "1"
+	
+	
+	"Proxies"
+	{
+		"MiniMap"
+		{
+			"resultVar" "$texture2transform"
+		}
+	}	
+}

@@ -1,0 +1,12 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/tools/toolsclip_human"
+	//"srgb?$basetexture" "tools/toolsclip_human-dx10"
+	"$translucent" "1"
+	"%compilenodraw" 1
+	"%compilepassbullets" 1
+	"%playerclip_human" 1
+	"$surfaceprop" "default_silent"
+	"%keywords" "tools"
+	"%noclimb" 1
+}

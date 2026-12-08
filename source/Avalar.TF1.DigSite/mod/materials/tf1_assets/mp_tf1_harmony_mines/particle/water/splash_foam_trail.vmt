@@ -1,0 +1,11 @@
+"SpriteCard"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/particle/water/splash_foam"
+	//"$additive" 	"1"
+	//$overbrightfactor 1
+	$translucent 	1
+	//"$nocull"	1
+	$splinetype	1
+
+	$vertexFogAmount 1
+}

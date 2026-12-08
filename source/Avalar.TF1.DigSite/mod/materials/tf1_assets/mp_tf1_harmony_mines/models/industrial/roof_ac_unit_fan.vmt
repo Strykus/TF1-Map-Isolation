@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/industrial/roof_ac_unit_fan_col"
+	"$surfaceprop" "default"
+}

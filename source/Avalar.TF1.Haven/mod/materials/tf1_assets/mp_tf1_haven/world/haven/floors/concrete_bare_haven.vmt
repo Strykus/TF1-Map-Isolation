@@ -1,0 +1,30 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "world\haven\floors\concrete_bare_haven_col"
+	"$bumpmap" "world\haven\floors\concrete_bare_haven_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\haven\floors\concrete_bare_haven_spc"
+	"$reflectiontintshininess" "world\haven\floors\concrete_bare_haven_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1.5"
+	"$fresnelcurvesharpness" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "1.5"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\haven\floors\concrete_bare_haven_exp"
+	"$envmaplightscale" ".95"
+	"$detailnormal" "world\detail\sand_mud_beach_01_dm_nml"
+	"$detailnormalmode" "1"
+	"$detailscale" "8"
+}

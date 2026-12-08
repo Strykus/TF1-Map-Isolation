@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "rock"
+	"$basetexture" "models\stone\rock_set_japan_05_col"
+	"$bumpmap" "models\stone\rock_set_japan_05_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\stone\rock_set_japan_05_spc"
+	"$reflectiontintshininess" "models\stone\rock_set_japan_05_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$EnvmapSharpnessBias" "-1"
+	"$specularboost" "1.5"
+	"$speculartint" "[0.5176471 0.5176471 0.5176471]"
+	"$shininessoverridevalue" "1"
+}

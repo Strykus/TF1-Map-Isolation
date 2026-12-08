@@ -1,0 +1,45 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "world\haven\walls\npe_walls_metal_white_haven_bm"
+	"$surfaceprop" "metal"
+	"$basetexture" "world\haven\walls\npe_walls_metal_white_haven_col"
+	"$bumpmap" ""
+	"$specularboost" "10"
+	"$reflectiontint" "world\haven\walls\npe_walls_metal_white_haven_spc"
+	"$reflectiontintshininess" "world\haven\walls\npe_walls_metal_white_haven_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "-2"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".8"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\haven\walls\npe_walls_metal_white_haven_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1 1 1]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "metal"
+	"$basetexture2" "world\haven\metal\metal_dark_rusty_scratched2_col"
+	"$bumpmap2" "world\haven\metal\metal_dark_rusty_scratched2_nml"
+	"$specularboost2" "1"
+	"$reflectiontint2" "world\haven\metal\metal_dark_rusty_scratched2_spc"
+	"$reflectiontintshininess2" "world\haven\metal\metal_dark_rusty_scratched2_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\haven\metal\metal_dark_rusty_scratched2_exp"
+	"$envmapLightScale2" ".95"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.2 0.2 0.2]"
+	"$speculartint2" "[1 1 1]"
+	
+}

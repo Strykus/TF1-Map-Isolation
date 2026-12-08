@@ -1,0 +1,30 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "world\concrete\dam_concrete_03_col"
+	"$bumpmap" "world\concrete\dam_concrete_03_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\concrete\dam_concrete_03_spc"
+	"$reflectiontintshininess" "world\concrete\dam_concrete_03_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.75 0.75 0.75]"
+	"$EnvmapSharpnessBias" "-1.5"
+	"$specularboost" "2"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\concrete\dam_concrete_03_exp"
+	"$envmaplightscale" ".95"
+	"$detailnormal" "tf1_assets/mp_tf1_haven/world/detail/metal_scuffed_dm_nml"
+	"$detailnormalmode" "1"
+	"$detailscale" "8"
+}

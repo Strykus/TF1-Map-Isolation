@@ -1,0 +1,9 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/tools/toolsblockbullets"
+	//"srgb?$basetexture" "tools/toolsblockbullets-dx10"
+	"$translucent" 1
+	"$nodecal" 1
+	"%compileNodraw" 1
+	"%keywords" "tools"
+}

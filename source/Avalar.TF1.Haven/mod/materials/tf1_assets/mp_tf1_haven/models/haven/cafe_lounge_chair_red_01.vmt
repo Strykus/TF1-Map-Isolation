@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\haven\cafe_lounge_chair_red_01_col"
+	"$bumpmap" "models\haven\cafe_lounge_chair_red_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\haven\cafe_lounge_chair_red_01_spc"
+	"$reflectiontintshininess" "models\haven\cafe_lounge_chair_red_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1.25"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "1.91"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$EnvmapSharpnessBias" "2"
+	"$specularboost" "1.3"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\haven\cafe_lounge_chair_red_01_exp"
+}

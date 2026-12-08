@@ -1,0 +1,25 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "world\floors\imc_floor_grate_01_2k_col"
+	"$bumpmap" "world\floors\imc_floor_grate_01_2k_nml"
+	"$alphatest" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\floors\imc_floor_grate_01_2k_spc"
+	"$reflectiontintshininess" "world\floors\imc_floor_grate_01_2k_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2.21"
+	"$envmaptint" "[0.8 0.8 0.8]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "1.5"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\floors\imc_floor_grate_01_2k_exp"
+	"$envmaplightscale" ".95"
+}

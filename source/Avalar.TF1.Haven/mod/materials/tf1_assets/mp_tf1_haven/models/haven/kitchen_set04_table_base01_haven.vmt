@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\furniture\kitchen_set04_table_base01_col"
+	"$bumpmap" "models\furniture\kitchen_set04_table_base01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\furniture\kitchen_set04_table_base01_spc"
+	"$reflectiontintshininess" "models\furniture\kitchen_set04_table_base01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2.33"
+	"$envmaptint" "[0.4 0.4 0.4]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\furniture\kitchen_set04_table_base01_exp"
+}

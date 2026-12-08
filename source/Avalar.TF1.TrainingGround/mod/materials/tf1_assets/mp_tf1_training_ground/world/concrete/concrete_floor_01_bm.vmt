@@ -1,0 +1,43 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_floor_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_floor_01_nml"
+	"$specularboost" ".5"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_floor_01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "-5"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\concrete\concrete_floor_01_exp"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.75 0.75 0.75]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "concrete"
+	"$basetexture2" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_floor_02_col"
+	"$bumpmap2" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_floor_02_nml"
+	"$specularboost2" ".5"
+	"$reflectiontint2" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_floor_02_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" ".5"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\concrete\concrete_floor_02_exp"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.75 0.75 0.75]"
+	"$speculartint2" "[1 1 1]"
+	
+	//Start of freehand input from reVaMpT//
+
+	"$envmaplightscale" ".9"	
+}

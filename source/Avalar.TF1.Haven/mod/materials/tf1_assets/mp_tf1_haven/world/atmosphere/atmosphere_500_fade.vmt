@@ -1,0 +1,18 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"UnlitTexture"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$additive" "1"
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+	"$godray" "1"
+	"$godrayMinFadeDist" "30"
+	"$godrayMaxFadeDist" "1000"
+
+	"$surfaceprop" "asphalt"
+	"$basetexture" "tf1_assets/mp_tf1_haven/world/atmosphere/atmosphere_cloud01_col"
+	"$translucent" "1"
+}

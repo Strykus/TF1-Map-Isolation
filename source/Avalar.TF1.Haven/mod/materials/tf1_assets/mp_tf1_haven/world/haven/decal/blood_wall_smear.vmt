@@ -1,0 +1,14 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$decal" "1"
+	"$decalscale" ".25"
+
+	"$surfaceprop" "default"
+	"$basetexture" "world\haven\decal\blood_wall_smear_col"
+	"$translucent" "1"
+}

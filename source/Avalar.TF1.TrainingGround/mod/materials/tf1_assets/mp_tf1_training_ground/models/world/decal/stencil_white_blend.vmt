@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/decal/stencil_white_blend_col"
+	"$surfaceprop" "default"
+	
+ 
+   "$translucent" 1
+ 	
+	"$decal" 1
+   "$decalscale" 0.25
+}

@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/metal/floating_village_carrier_engine_02_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/metal/floating_village_carrier_engine_02_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/metal/floating_village_carrier_engine_02_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/world/metal/floating_village_carrier_engine_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "1"
+	"$specularboost" "3"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\metal\floating_village_carrier_engine_02_exp"
+	//Start of freehand input from reVaMpT//
+
+	"$envmaplightscale" ".9"
+	
+}

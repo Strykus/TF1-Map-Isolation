@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\containers\buckle_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\containers\buckle_nml"
+}

@@ -1,0 +1,28 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "rock"
+	"$basetexture" "world\stone\rock_rough_floating_village_03_col"
+	"$bumpmap" "world\stone\rock_rough_floating_village_03_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\stone\rock_rough_floating_village_03_spc"
+	"$reflectiontintshininess" "world\stone\rock_rough_floating_village_03_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "0"
+	"$envmaptint" "[0.1 0.1 0.1]"
+	"$EnvmapSharpnessBias" "-.2"
+	"$specularboost" ".1"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\dev\dev_dk_grey_exp"
+	"$detailnormal" "world\detail\rock_wall_floating_village_01_dm_nml"
+	"$detailnormalmode" "1"
+	"$detailscale" "8"
+	//Start of freehand input from reVaMpT//
+
+	"$envmaplightscale" ".9"
+	
+}

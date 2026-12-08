@@ -1,0 +1,20 @@
+{
+  "built": true,
+  "source": "[private value omitted; see local report]",
+  "sourceSHA256": "91bdce7edf946f1fd299235094398782baac5bec4368526612762a45cdbc7955",
+  "outputSHA256": "e8f9a0511b68f63ddba888dd0ae896231a295aca8f7de718954898368e65ee44",
+  "goblinSHA256": "c275ee3bdb70cef1f31ae5cf683c0ac62911b9d24bc599d7dc0cb95554066a9f",
+  "map": "mp_tf1_training_ground",
+  "nativeFunction": "AiGameModes_SpawnDropShip",
+  "flightPathFilter": "GetZiplineDropshipSpawns",
+  "attritionSHA256": "b5bd181c51f070ad054809e230f4300a6eefb097c6929f11db585955af580b3a",
+  "supportedModes": [
+    "aitdm",
+    "at"
+  ],
+  "behavior": "Four native grunts rappel from a hovering dropship; Attrition retains native initial waves, reinforcement selection and cooldowns",
+  "fallback": "Native pod when no flight-path-tested point exists in the active camp",
+  "nativeBountyTrackingPreserved": true,
+  "orientationAudit": "Compare all five shared flight heights and retain the largest native-checked site set; eight-yaw flight/zipline checks",
+  "runtimeVerified": false
+}

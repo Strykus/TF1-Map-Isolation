@@ -1,0 +1,8 @@
+"SpriteCard"
+{
+	"$basetexture" "tf1_port/mp_tf1_haven/particle/water/splash_foam"
+	//"$mod2x" "1"
+	"$translucent" "1"
+
+	$vertexFogAmount 1
+}

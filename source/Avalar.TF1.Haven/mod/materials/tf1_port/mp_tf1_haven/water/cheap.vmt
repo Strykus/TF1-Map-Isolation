@@ -1,0 +1,52 @@
+Water
+{
+	"$nodecal" "1"
+	$forceexpensive	1
+	$normalmap		"tf1_port/mp_tf1_haven/water/normal"
+
+	$flowmap		"tf1_port/mp_tf1_haven/water/flow"
+	$flow_normaluvscale	1000.0
+	$flow_worlduvscale	10
+	$flow_timeintervalinseconds	0.4	// Amount of time before the change happens
+	$flow_uvscrolldistance 	0.075	// Stretch of UV Distance before change over to second set of flow
+	$flow_bumpstrength 	2.4
+	$flow_timescale 	1.35
+
+	$flow_noise_texture	"tf1_port/mp_tf1_haven/water/noise"
+	$flow_noise_scale	0.01
+
+	$flow_debug 0
+
+
+	// Hack to force env mapping...but is not compatable with $reflecttexture
+	$forceenvmap 1
+	$envmap "tf1_port/mp_tf1_haven/water/original_haven_cube"
+	$reflecttint		"{ 400 400 400 }"
+	$forcefresnel ".25"
+
+	
+	$abovewater 1
+	$bottommaterial "tf1_port/mp_tf1_haven/water/beneath"
+
+	$fogenable 1
+	$fogstart 	0 		//was 0
+	$fogend 	120		//was 60  
+	$lightmap 1
+
+	// DX11 fog---------------------------------
+	$foghalfdists "[ 60 200 300 ]"
+	$fogillum "[  0 0 .025 ]"
+	
+	//40 200 300
+	
+	%compilewater 1
+	%tooltexture "tf1_port/mp_tf1_haven/water/normal"
+	$surfaceprop "water"
+
+ 	// refract on non-consoles only
+	$refracttexture "_rt_WaterRefraction"
+	$refractamount 10
+	$refracttint "{ 100 140 150 }"
+	$nonrefracttint "{ 23 50 55 }"
+}
+

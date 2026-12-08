@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/lamps/light_wall_horizontal_industrial_brown_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/models/lamps/light_wall_horizontal_industrial_brown_nml"
+}

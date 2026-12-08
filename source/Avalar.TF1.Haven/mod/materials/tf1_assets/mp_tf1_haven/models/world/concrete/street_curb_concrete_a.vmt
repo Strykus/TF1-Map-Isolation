@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "world\concrete\street_curb_concrete_a_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "world\concrete\street_curb_concrete_a_nml"
+}

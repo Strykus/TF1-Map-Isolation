@@ -1,0 +1,52 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "world\concrete\concrete_sidewalk_dirty02_bm"
+	"$surfaceprop" "concrete"
+	"$basetexture" "world\concrete\concrete_sidewalk_clean01_col"
+	"$bumpmap" "world\concrete\concrete_sidewalk_clean01_nml"
+	"$specularboost" "1.5"
+	"$reflectiontint" "world\concrete\concrete_sidewalk_clean01_spc"
+	"$reflectiontintshininess" "world\concrete\concrete_sidewalk_clean01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "0"
+	"$fresnelamount" "0"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "3"
+	"$shininess" "world\concrete\concrete_sidewalk_clean01_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "6"
+	"$detailnormal" "world\detail\sand_mud_beach_01_dm_nml"
+	"$detailnormalmode" "1"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1 1 1]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "concrete"
+	"$basetexture2" "world\concrete\concrete_sidewalk_dirty02_col"
+	"$bumpmap2" "world\concrete\concrete_sidewalk_dirty02_nml"
+	"$specularboost2" "2"
+	"$reflectiontint2" "world\concrete\concrete_sidewalk_dirty02_spc"
+	"$reflectiontintshininess2" "world\concrete\concrete_sidewalk_dirty02_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "0"
+	"$fresnelintensity2" "1"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\concrete\concrete_sidewalk_clean01_exp"
+	"$envmapLightScale2" ".95"
+	//"$detailscale" is using Slot1's value"
+	"$detailnormal2" "world\detail\sand_mud_beach_01_dm_nml"
+	"$detailnormalmode2" "1"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[1 1 1]"
+	"$speculartint2" "[1 1 1]"
+	
+	//Start of freehand input from reVaMpT//
+
+		
+}

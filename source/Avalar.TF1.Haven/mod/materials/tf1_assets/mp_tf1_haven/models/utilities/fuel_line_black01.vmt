@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "rubber"
+	"$basetexture" "models\utilities\fuel_line_black01_col"
+	"$bumpmap" "models\utilities\fuel_line_black01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\utilities\fuel_line_black01_spc"
+	"$reflectiontintshininess" "models\utilities\fuel_line_black01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1.5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "1.4"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "1.5"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\utilities\fuel_line_black01_exp"
+}

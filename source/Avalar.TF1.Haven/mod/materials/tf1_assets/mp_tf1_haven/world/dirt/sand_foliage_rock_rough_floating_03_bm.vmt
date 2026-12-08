@@ -1,0 +1,49 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$blendmodulatetexture" "world\dirt\sand_mud_beach_01_bm"
+	"$surfaceprop" "sand"
+	"$basetexture" "world\dirt\sand_foliage_01_col"
+	"$bumpmap" "world\dirt\sand_foliage_01_nml"
+	"$specularboost" "1"
+	"$reflectiontint" "world\dirt\sand_foliage_01_spc"
+	"$reflectiontintshininess" "world\dirt\sand_foliage_01_spc"
+	"$envmapSharpnessBias" "0"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\dirt\sand_foliage_01_exp"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1 1 1]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "rock"
+	"$basetexture2" "world\stone\rock_rough_floating_village_03_col"
+	"$bumpmap2" "world\stone\rock_rough_floating_village_03_nml"
+	"$specularboost2" ".1"
+	"$reflectiontint2" "world\stone\rock_rough_floating_village_03_spc"
+	"$reflectiontintshininess2" "world\stone\rock_rough_floating_village_03_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "0"
+	"$fresnelintensity2" "2"
+	"$fresnelcurvesharpness2" "0"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\dev\dev_dk_grey_exp"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.1 0.1 0.1]"
+	"$speculartint2" "[1 1 1]"
+	
+	//Start of freehand input from reVaMpT//
+
+	"$envmaplightscale" ".95"
+		
+}

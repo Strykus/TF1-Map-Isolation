@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$decal" "1"
+	"$decalscale" ".25"
+
+	"$surfaceprop" "mud"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/mud/mud_streams_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/mud/mud_streams_nml"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/mud/mud_streams_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/world/mud/mud_streams_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "-1.5"
+	"$specularboost" "1.5"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\mud\mud_streams_exp"
+	//Start of freehand input from reVaMpT//
+
+	"$envmaplightscale" ".99"
+}

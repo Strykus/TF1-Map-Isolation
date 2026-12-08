@@ -1,0 +1,21 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\utilities\wall_waterpipe_col"
+	"$bumpmap" "models\utilities\wall_waterpipe_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\utilities\wall_waterpipe_spc"
+	"$reflectiontintshininess" "models\utilities\wall_waterpipe_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "0.9"
+	"$envmaptint" "[0.75 0.75 0.75]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "1.5"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\utilities\wall_waterpipe_exp"
+}

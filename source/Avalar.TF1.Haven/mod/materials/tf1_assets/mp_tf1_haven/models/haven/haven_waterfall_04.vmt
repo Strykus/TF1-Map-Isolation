@@ -1,0 +1,32 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"UnlitTexture"
+{
+	"$nocull" "1"
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$additive" "1"
+	"$godray" "1"
+	"$godrayMinFadeDist" "64"
+	"$godrayMaxFadeDist" "128"
+
+	"$surfaceprop" "default"
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/haven/haven_waterfall_04_col"
+	//Start of freehand input from reVaMpT//
+
+	$scrolling_rate ".1"
+	$scrolling_angle "90"
+	
+	"Proxies"
+	{
+	
+		"TextureScroll"
+		{
+		"texturescrollvar" "$BASETEXTURETRANSFORM"
+		"texturescrollrate" $scrolling_rate
+		"texturescrollangle" $scrolling_angle
+		}
+	}
+	
+}

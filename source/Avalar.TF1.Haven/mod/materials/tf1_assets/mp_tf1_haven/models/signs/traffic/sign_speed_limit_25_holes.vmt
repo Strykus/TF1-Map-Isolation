@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\signs\traffic\sign_speed_limit_25_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\signs\traffic\sign_speed_limit_25_nml"
+}

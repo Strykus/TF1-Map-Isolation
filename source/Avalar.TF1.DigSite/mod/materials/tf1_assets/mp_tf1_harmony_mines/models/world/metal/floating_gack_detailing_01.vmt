@@ -1,0 +1,8 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/metal/floating_gack_detailing_01_col"
+}

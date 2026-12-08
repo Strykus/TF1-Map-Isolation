@@ -1,0 +1,44 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/dirt/harmony_mines_dirt_01_bm"
+	"$surfaceprop" "dirt"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/dirt/harmony_mines_dirt_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/dirt/harmony_mines_dirt_01_nml"
+	"$specularboost" "1"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/dirt/harmony_mines_dirt_01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/dirt/harmony_mines_dirt_01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "-.5"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "1.49"
+	"$shininess" "world\harmony_mines\dirt\harmony_mines_dirt_01_exp"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.15 0.15 0.15]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "sand"
+	"$basetexture2" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/sand/harmony_mines_dry_sand_01_col"
+	"$bumpmap2" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/sand/harmony_mines_dry_sand_01_nml"
+	"$specularboost2" "1"
+	"$reflectiontint2" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/sand/harmony_mines_dry_sand_01_spc"
+	"$reflectiontintshininess2" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/sand/harmony_mines_dry_sand_01_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" ".5"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\harmony_mines\sand\harmony_mines_dry_sand_01_exp"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.15 0.15 0.15]"
+	"$speculartint2" "[1 1 1]"
+	
+	"$blendLayer2Transform" "center .5 .5 scale 2 2 rotate 0 translate 0 0"
+}

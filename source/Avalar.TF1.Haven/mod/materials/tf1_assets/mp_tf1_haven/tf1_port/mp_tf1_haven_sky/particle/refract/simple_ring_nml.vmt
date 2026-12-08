@@ -1,0 +1,14 @@
+"Refract"
+{
+ 	"$normalmap" "tf1_assets/mp_tf1_haven/tf1_port/mp_tf1_haven_sky/particle/refract/simple_ring_nml"
+ 	"$refractamount" ".1"
+	"$vertexalpha" "1"
+	"$vertexcolor" "1"
+	"$translucent" "1"
+	"$forcerefract" 1
+ 	"$bluramount" "1"
+	"$nofog" "1"
+	"$vertexcolormodulate" "1"
+	"$NoCull" 1
+	"$nowritez" "1"
+}

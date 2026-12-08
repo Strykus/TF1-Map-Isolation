@@ -1,0 +1,21 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "cloth"
+	"$basetexture" "world\haven\signs\canvas_01_col"
+	"$bumpmap" "world\haven\signs\canvas_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\haven\signs\canvas_01_spc"
+	"$reflectiontintshininess" "world\haven\signs\canvas_01_spc"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininessoverridevalue" "1"
+}

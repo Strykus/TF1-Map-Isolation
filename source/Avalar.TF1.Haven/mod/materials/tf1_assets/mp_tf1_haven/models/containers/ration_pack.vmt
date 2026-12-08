@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\containers\ration_pack_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\containers\ration_pack_nml"
+}

@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "plastic"
+	"$basetexture" "world\utility\floor_lightstrip_plastic_col"
+	"$bumpmap" "world\utility\floor_lightstrip_plastic_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\utility\floor_lightstrip_plastic_spc"
+	"$reflectiontintshininess" "world\utility\floor_lightstrip_plastic_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".2"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2.41"
+	"$envmaptint" "[0.75 0.75 0.75]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\utility\floor_lightstrip_plastic_exp"
+	"$selfillum" "1"
+	"$selfillumtint" "[1 0.972549 0.9019608]"
+}

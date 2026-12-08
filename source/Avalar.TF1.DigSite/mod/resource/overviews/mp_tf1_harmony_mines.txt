@@ -1,0 +1,14 @@
+"mp_tf1_harmony_mines"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_harmony_mines
+ }
+ pos_x -5471
+ pos_y 2475
+ scale 8
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}

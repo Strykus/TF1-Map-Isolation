@@ -1,0 +1,43 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_haven/world/haven/walls/building_walls_glass_06_bm"
+	"$surfaceprop" "metal"
+	"$basetexture" "world\haven\walls\building_walls_glass_06_col"
+	"$bumpmap" "world\haven\walls\building_walls_glass_06_nml"
+	"$specularboost" "2"
+	"$reflectiontint" "world\haven\walls\building_walls_glass_06_spc"
+	"$reflectiontintshininess" "world\haven\walls\building_walls_glass_06_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "-2"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "3"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\haven\walls\building_walls_glass_06_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1 0.8980392 0.6980392]"
+	"$speculartint" "[1 0.8980392 0.6980392]"
+	
+
+	"$surfaceprop2" "metal"
+	"$basetexture2" "world\haven\metal\metal_copper_tarnished_dark_col"
+	"$bumpmap2" ""
+	"$specularboost2" "1"
+	"$reflectiontint2" ""
+	"$reflectiontintshininess2" ""
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\haven\metal\metal_copper_tarnished_dark_exp"
+	"$envmapLightScale2" ".95"
+	//"$detailscale" is using Slot1's value"
+	"$envmaptint2" "[1 1 1]"
+	"$speculartint2" "[1 1 1]"
+	
+}

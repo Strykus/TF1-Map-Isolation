@@ -1,0 +1,14 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nocull" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/titans/titan_destruction/titan_damage_b_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/titans/titan_destruction/titan_damage_b_nml"
+	"$translucent" "1"
+	"$selfillum" "1"
+	"$selfillummask" "tf1_assets/mp_tf1_training_ground/models/titans/titan_destruction/titan_destruction_b_glw"
+	"$selfillumtint" "[10 4.078432 4.078432]"
+}

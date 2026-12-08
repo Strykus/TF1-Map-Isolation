@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcolor_is_tint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "Wood_Plank"
+	"$basetexture" "models\world\cloth\rope_old_col"
+	"$bumpmap" "models\world\cloth\rope_old_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\world\cloth\rope_old_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelranges" "[1.5 .3 1]"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.105882352941176 0.105882352941176 0.105882352941176]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[0.1058824 0.1058824 0.1058824]"
+	"$shininessoverridevalue" "1"
+}

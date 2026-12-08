@@ -1,0 +1,10 @@
+"spritecard"
+{
+	"$basetexture" "tf1_port/mp_tf1_haven/particle/glows/flare_hoop"
+	// $translucent 1
+	//$additive 1
+	"$additive" "1"
+	$ignorez 1
+	$depthblend 0
+	$muloutputbyalpha 1
+}

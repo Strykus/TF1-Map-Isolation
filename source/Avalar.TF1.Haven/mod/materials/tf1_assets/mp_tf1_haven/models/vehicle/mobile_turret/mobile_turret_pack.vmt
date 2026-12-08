@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "Models\vehicle\mobile_turret\mobile_turret_pack_col"
+	"$bumpmap" "Models\vehicle\mobile_turret\mobile_turret_pack_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "Models\vehicle\mobile_turret\mobile_turret_pack_spc"
+	"$reflectiontintshininess" "Models\vehicle\mobile_turret\mobile_turret_pack_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "Models\vehicle\mobile_turret\mobile_turret_pack_exp"
+}

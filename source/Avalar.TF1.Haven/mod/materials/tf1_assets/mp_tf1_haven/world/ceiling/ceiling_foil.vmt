@@ -1,0 +1,9 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "plastic"
+	"$basetexture" "world\ceiling\ceiling_foil_col"
+	"$bumpmap" "world\ceiling\ceiling_foil_nml"
+}

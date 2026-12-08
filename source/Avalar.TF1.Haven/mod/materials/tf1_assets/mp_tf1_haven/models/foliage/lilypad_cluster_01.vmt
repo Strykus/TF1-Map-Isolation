@@ -1,0 +1,12 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+
+	"$surfaceprop" "foliage"
+	"$basetexture" "models\foliage\lilypad_cluster_01_col"
+	"$bumpmap" "models\foliage\lilypad_cluster_01_nml"
+	"$alphatest" "1"
+}

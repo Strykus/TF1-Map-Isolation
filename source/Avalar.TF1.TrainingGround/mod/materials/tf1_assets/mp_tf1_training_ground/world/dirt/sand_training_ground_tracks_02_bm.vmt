@@ -1,0 +1,45 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_training_ground/world/dirt/sand_mud_beach_tracks_bm"
+	"$surfaceprop" "sand"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/dirt/sand_training_ground_02_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/dirt/desert_sand_flat_02_nml"
+	"$specularboost" ".25"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/dirt/desert_sand_flat_02_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/world/dirt/desert_sand_flat_02_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "0"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "3.5"
+	"$fresnelcurvesharpness" "0.72"
+	"$envmapLambertian" "0"
+	"$shininess" "world\dirt\desert_sand_flat_02_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.2 0.2 0.2]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "dirt"
+	"$basetexture2" "tf1_assets/mp_tf1_training_ground/world/dirt/sand_mud_beach_tracks_col"
+	"$bumpmap2" "tf1_assets/mp_tf1_training_ground/world/dirt/sand_mud_beach_tracks_nml"
+	"$specularboost2" ".2"
+	"$reflectiontint2" "tf1_assets/mp_tf1_training_ground/world/dirt/sand_mud_beach_tracks_spc"
+	"$reflectiontintshininess2" "tf1_assets/mp_tf1_training_ground/world/dirt/sand_mud_beach_tracks_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\dirt\sand_mud_beach_tracks_exp"
+	"$envmapLightScale2" ".95"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.1 0.1 0.1]"
+	"$speculartint2" "[1 1 1]"
+	
+}

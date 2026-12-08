@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/switchback/signs/sign_clothes_col"
+	"$translucent" "1"
+	"$selfillum" "1"
+	"$selfillummask" "tf1_assets/mp_tf1_haven/models/switchback/signs/sign_clothes_ilm"
+	"$selfillumtint" "[0.8 0.8 0.8]"
+	//Start of freehand input from reVaMpT//
+
+	"Proxies"
+	{
+		//chevron flicker
+		"UniformNoise"
+		{
+			"minVal" .7
+			"maxVal" 1
+			"resultVar" "$alpha"
+		}
+	}
+}

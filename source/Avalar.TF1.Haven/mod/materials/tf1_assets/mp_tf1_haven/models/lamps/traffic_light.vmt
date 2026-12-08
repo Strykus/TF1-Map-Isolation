@@ -1,0 +1,25 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\lamps\traffic_light_col"
+	"$bumpmap" "models\lamps\traffic_light_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\lamps\traffic_light_spc"
+	"$reflectiontintshininess" "models\lamps\traffic_light_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "-.9"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\lamps\traffic_light_exp"
+	"$selfillum" "1"
+	"$selfillummask" "models\lamps\traffic_light_ilm"
+	"$selfillumtint" "[1.5 1.5 1.5]"
+}

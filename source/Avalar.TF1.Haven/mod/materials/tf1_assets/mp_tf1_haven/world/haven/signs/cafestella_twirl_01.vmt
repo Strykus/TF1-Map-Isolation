@@ -1,0 +1,46 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "tf1_assets/mp_tf1_haven/world/haven/signs/cafestella_twirl_01_col"
+	"$selfillum" "1"
+	//Start of freehand input from reVaMpT//
+
+	"$rotatespeed" 1 
+	      
+	     "Proxies" 
+	     { 
+	                    
+		//flicker
+	
+		"UniformNoise"
+	
+		{
+	
+	
+		"minVal" 0.9 
+	
+		"maxVal" 1 
+	
+		"resultVar" "$selfIllumTint"
+	
+		}
+	
+	 
+	               //rotate the basetexture using a variable 
+	          "LinearRamp" 
+	          { 
+	               "rate" 15 
+	               "resultVar" "$rotatespeed" 
+	          } 
+	           
+	               "TextureTransform" 
+	          { 
+	               "rotateVar" "$rotatespeed" 
+	               "resultvar" "$basetexturetransform"
+	          } 
+	     } 
+	
+}

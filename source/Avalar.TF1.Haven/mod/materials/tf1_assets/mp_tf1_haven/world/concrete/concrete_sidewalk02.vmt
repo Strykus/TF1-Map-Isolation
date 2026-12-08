@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "world\concrete\concrete_sidewalk02_col"
+	"$bumpmap" "world\concrete\concrete_sidewalk02_nml"
+	"$surfaceprop" "concrete"
+}

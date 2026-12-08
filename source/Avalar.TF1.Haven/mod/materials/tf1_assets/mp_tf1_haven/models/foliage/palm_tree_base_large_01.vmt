@@ -1,0 +1,25 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+
+	"$surfaceprop" "Wood_Solid"
+	"$basetexture" "models\foliage\palm_tree_base_large_01_col"
+	"$bumpmap" "models\foliage\palm_tree_base_large_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\foliage\palm_tree_base_large_01_spc"
+	"$reflectiontintshininess" "models\foliage\palm_tree_base_large_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "0"
+	"$envmaptint" "[0.25 0.25 0.25]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" ".75"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\foliage\palm_tree_base_large_01_spc"
+}

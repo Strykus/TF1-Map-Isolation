@@ -1,0 +1,12 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\lamps\city_light_col"
+	"$bumpmap" "models\lamps\city_light_nml"
+	"$selfillum" "1"
+	"$selfillummask" "models\lamps\city_light_a"
+	"$selfillumtint" "[0.4 0.4 0.4]"
+}

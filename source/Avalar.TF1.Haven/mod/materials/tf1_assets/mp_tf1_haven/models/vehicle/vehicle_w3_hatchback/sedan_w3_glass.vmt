@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "models\vehicle\vehicle_w3_hatchback\sedan_w3_glass_col"
+	"$bumpmap" "models\vehicle\vehicle_w3_hatchback\sedan_w3_glass_nml"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\vehicle\vehicle_w3_hatchback\sedan_w3_glass_spc"
+	"$reflectiontintshininess" "models\vehicle\vehicle_w3_hatchback\sedan_w3_glass_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "10"
+	"$fresnelcurvesharpness" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "0"
+	"$envmaptint" "[1.63137254901961 1.92941176470588 2.19607843137255]"
+	"$EnvmapSharpnessBias" "-5"
+	"$speculartint" "[0.4078431 0.4823529 0.5490196]"
+	"$shininess" "models\vehicle\vehicle_w3_hatchback\sedan_w3_glass_exp"
+}

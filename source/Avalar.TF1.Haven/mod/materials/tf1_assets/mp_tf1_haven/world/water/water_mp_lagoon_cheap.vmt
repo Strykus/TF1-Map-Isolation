@@ -1,0 +1,9 @@
+"Refract"
+{
+ "$normalmap" "world/water/water_floating_village_nml"
+ "$refractamount" "0.035"
+ "$refracttint" "[0.39215686274509803 0.5490196078431373 0.5882352941176471]"
+ "$nocull" "1"
+ "$translucent" "1"
+ "$surfaceprop" "water"
+}

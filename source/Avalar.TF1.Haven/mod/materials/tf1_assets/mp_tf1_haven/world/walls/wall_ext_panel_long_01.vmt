@@ -1,0 +1,26 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "world\walls\wall_ext_panel_long_01_col"
+	"$bumpmap" "world\walls\wall_ext_panel_long_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\walls\wall_ext_panel_long_01_spc"
+	"$reflectiontintshininess" "world\walls\wall_ext_panel_long_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "2"
+	"$specularboost" ".75"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\walls\wall_ext_panel_long_01_exp"
+	//Start of freehand input from reVaMpT//
+
+	"$envmaplightscale" "1"
+}

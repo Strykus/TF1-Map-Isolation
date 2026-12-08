@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/foliage/fern_spiky"
+	"$surfaceprop" "default"
+	"$alphatest"			1
+	//"$alpha"				1
+	//"$nocull"               1	
+}

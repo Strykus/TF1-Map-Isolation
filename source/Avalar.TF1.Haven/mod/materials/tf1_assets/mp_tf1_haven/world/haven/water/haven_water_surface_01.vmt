@@ -1,0 +1,44 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$nodecal" "1"
+
+	"$surfaceprop" "water"
+	"$basetexture" "tf1_assets/mp_tf1_haven/world/haven/water/haven_water_surface_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_haven/world/haven/water/haven_water_surface_01_nml"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_haven/world/haven/water/haven_water_surface_01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_haven/world/haven/water/haven_water_surface_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "4"
+	"$fresnelcurvesharpness" "0.22"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "0.34"
+	"$envmaptint" "[0.1 0.1 0.1]"
+	"$EnvmapSharpnessBias" "-4"
+	"$specularboost" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\haven\water\haven_water_surface_01_exp"
+	"$envmaplightscale" ".95"
+	//Start of freehand input from reVaMpT//
+
+	$scrolling_rate ".06"
+	$scrolling_angle "90"
+	
+	"Proxies"
+	{
+	
+	"TextureScroll"
+	{
+	"texturescrollvar" "$BASETEXTURETRANSFORM"
+	"texturescrollrate" $scrolling_rate
+	"texturescrollangle" $scrolling_angle
+	}
+	
+	
+	
+	}
+}

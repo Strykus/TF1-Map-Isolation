@@ -1,0 +1,26 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "world\haven\walls\npe_walls_metal_white_haven_col"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\haven\walls\npe_walls_metal_white_haven_spc"
+	"$reflectiontintshininess" "world\haven\walls\npe_walls_metal_white_haven_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".8"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "-2"
+	"$specularboost" "10"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\haven\walls\npe_walls_metal_white_haven_exp"
+	"$envmaplightscale" ".95"
+}

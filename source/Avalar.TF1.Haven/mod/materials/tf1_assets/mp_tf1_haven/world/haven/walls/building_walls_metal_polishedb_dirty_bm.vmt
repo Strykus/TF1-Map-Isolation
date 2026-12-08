@@ -1,0 +1,45 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_haven/world/haven/walls/building_walls_metal_polishedc_dirty_bm"
+	"$surfaceprop" "metal"
+	"$basetexture" "world\haven\walls\building_walls_metal_polishedB_col"
+	"$bumpmap" "world\haven\walls\building_walls_metal_polishedB_nml"
+	"$specularboost" "2.5"
+	"$reflectiontint" "world\haven\walls\building_walls_metal_polishedB_spc"
+	"$reflectiontintshininess" "world\haven\walls\building_walls_metal_polishedB_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "2"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\haven\walls\building_walls_metal_polishedB_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1.2 1.2 1.2]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "metalpanel"
+	"$basetexture2" "world\haven\walls\building_walls_metal_polishedB_dirty_col"
+	"$bumpmap2" "world\haven\walls\building_walls_metal_polishedC_dirty_nml"
+	"$specularboost2" "1"
+	"$reflectiontint2" "world\haven\walls\building_walls_metal_polishedC_dirty_spc"
+	"$reflectiontintshininess2" "world\haven\walls\building_walls_metal_polishedC_dirty_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1.5"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\haven\walls\building_walls_metal_polishedC_dirty_exp"
+	"$envmapLightScale2" ".99"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.6 0.6 0.6]"
+	"$speculartint2" "[1 1 1]"
+	
+}

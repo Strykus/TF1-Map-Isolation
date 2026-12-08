@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "world\metal\metal_light_rusty_pole_col"
+	"$bumpmap" "world\metal\metal_light_rusty_pole_nml"
+	"$surfaceprop" "metal"
+}

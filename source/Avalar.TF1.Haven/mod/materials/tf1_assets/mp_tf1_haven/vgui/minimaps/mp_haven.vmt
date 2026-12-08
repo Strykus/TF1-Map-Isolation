@@ -1,0 +1,19 @@
+"UnlitTwoTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/vgui/hud/threathud_minimap_alpha"
+	"$Texture2" "tf1_assets/mp_tf1_haven/overviews/mp_haven"
+
+	"$translucent" "1"
+	"$vertexcolor" "1"
+	"$vertexalpha" "1"
+	"$ignorez"     "1"
+	
+	
+	"Proxies"
+	{
+		"MiniMap"
+		{
+			"resultVar" "$texture2transform"
+		}
+	}	
+}

@@ -1,0 +1,44 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_training_ground/world/mud/mud_streaks_01_bm"
+	"$surfaceprop" "metalpanel"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/metal/metal_panel_floor_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/metal/metal_panel_floor_01_nml"
+	"$specularboost" "2.5"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/metal/metal_panel_floor_01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "-1.5"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\metal\metal_panel_floor_01_exp"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "mud"
+	"$basetexture2" "tf1_assets/mp_tf1_training_ground/world/mud/mud_puddle_05_col"
+	"$bumpmap2" "tf1_assets/mp_tf1_training_ground/world/mud/mud_puddle_05_nml"
+	"$specularboost2" "1"
+	"$reflectiontint2" "tf1_assets/mp_tf1_training_ground/world/mud/mud_puddle_05_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1.5"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\mud\mud_puddle_05_exp"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[3 3 3]"
+	"$speculartint2" "[1 1 1]"
+	
+	//Start of freehand input from reVaMpT//
+
+	"$envmaplightscale" ".95"
+}

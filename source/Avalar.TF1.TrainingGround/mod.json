@@ -1,0 +1,70 @@
+{
+  "Name": "Avalar.TF1.TrainingGround",
+  "Version": "1.0.4",
+  "LoadPriority": 200,
+  "RequiredOnClient": true,
+  "Description": "Titanfall 1 port of the map Training Ground in Titanfall 2",
+  "Scripts": [
+    {
+      "Path": "lobby/sh_mp_tf1_training_ground.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "TF1Port_mp_tf1_training_ground_Register"
+      },
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_training_ground_Register"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_training_ground_lighting.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_training_ground_Init",
+        "Destroy": "TF1Port_mp_tf1_training_ground_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_training_ground_turrets.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_training_ground_Turrets_Precache",
+        "After": "TF1Port_mp_tf1_training_ground_Turrets_Init"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_training_ground_miles.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_training_ground_Miles_Init",
+        "Destroy": "TF1Port_mp_tf1_training_ground_Miles_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_training_ground_lifecycle.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_training_ground_ServerInit"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_training_ground_tower.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "Before": "TF1TrainingGroundTower_ClientPrecache",
+        "After": "TF1TrainingGroundTower_ClientInit",
+        "Destroy": "TF1TrainingGroundTower_ClientShutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_training_ground_tower.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1TrainingGroundTower_ServerPrecache",
+        "After": "TF1TrainingGroundTower_ServerInit"
+      }
+    }
+  ],
+  "Localisation": [
+    "resource/names_mp_tf1_training_ground_%language%.txt"
+  ]
+}

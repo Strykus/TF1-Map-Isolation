@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/floors/floor_trim_concrete_hztl_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/floors/floor_trim_concrete_hztl_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/floors/floor_trim_concrete_hztl_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/world/floors/floor_trim_concrete_hztl_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.976470588235294 0.933333333333333 0.784313725490196]"
+	"$EnvmapSharpnessBias" "1"
+	"$speculartint" "[0.9764706 0.9333333 0.7843137]"
+	"$shininess" "world\floors\floor_trim_concrete_hztl_exp"
+}

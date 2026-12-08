@@ -1,0 +1,19 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nocull" "1"
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"%compilePassBullets" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/imc_base/metal_grate_hexholes_col_mip0"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/imc_base/metal_grate_hexagon_holes_nml"
+	"$alphatest" "1"
+	//Start of freehand input from reVaMpT//
+
+	"$VERTCOLOR_IS_TINT" 1
+	
+}

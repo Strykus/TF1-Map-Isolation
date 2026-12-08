@@ -1,0 +1,82 @@
+Water
+{
+	$forceexpensive 1
+	$normalmap		"tf1_port/mp_tf1_haven/water/normal"
+	
+	"$scroll1" "[.01 .01]"
+	"$scroll2" "[-.0086 .0096]"
+
+//	$flowmap		"tf1_port/mp_tf1_haven/water/flow"
+//	$flow_normaluvscale	120.0
+//	$flow_worlduvscale	3
+//	$flow_timeintervalinseconds	0.4	// Amount of time before the change happens
+//	$flow_uvscrolldistance 	0.075	// Stretch of UV Distance before change over to second set of flow
+//	$flow_bumpstrength 	0.4
+//	$flow_timescale 	0.35
+
+//	$flow_noise_texture	"tf1_port/mp_tf1_haven/water/noise"
+//	$flow_noise_scale	0.01
+
+//	$flow_debug 0
+	
+
+//	$basetexture "world/water/water_floating_village_overlay"
+//	$color_flow_uvscale 256
+//	$color_flow_timeintervalinseconds 4.8
+//	$color_flow_uvscrolldistance 0.0	
+//	$color_flow_lerpexp 0.98 // Default is 1.0
+//	$color_flow_displacebynormalstrength 0.02
+
+//	$reflecttexture	"_rt_WaterReflection"
+//	$reflectamount	.25 				//amount of distortion in reflection
+//	$reflecttint		"{ 200 200 200 }"
+////	$reflectskyboxonly	1
+//	$reflectonlymarkedentities	1  
+////	$reflectentities 1             // Reflect all entities (Most expensive)
+
+	$refracttexture "_rt_WaterRefraction"
+	$refractamount ".2"	//was .2
+	$refracttint "{ 100 150 160 }"
+
+	$abovewater 0
+
+	$fogenable 1
+	$fogstart -3000		//was -200
+	$fogend 650			//was 300
+//	$lightmapwaterfog 1
+
+	// DX11 fog
+// matching look
+	$foghalfdists "[ 70 80 80 ]"
+	$fogillum "[ 0.02 0.08 0.1 ]"
+
+// caribbean look
+//	$foghalfdists "[ 500 1100 1200 ]"
+//	$fogillum "[ 0.02 0.08 0.1 ]"
+
+// dirty look
+//	$foghalfdists "[ 60 50 40 ]"
+//	$fogillum "[ 0.06 0.05 0.02 ]"
+
+	// 20 and lower, can't lightmap the water fog, so we have to tweak a bunch of stuff to make it look right.
+	$fogcolor "{ 22 48 52 }"  //"{ 22 65 83 }"
+	$flashlighttint 200
+
+	%compilewater 1
+	%tooltexture "tf1_port/mp_tf1_haven/water/normal"
+	$surfaceprop "water"
+	
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar" "$bumptransform"
+			"texturescrollrate" .02
+			"texturescrollangle" 25.00
+		}
+		"WaterLOD"
+		{
+		}
+			
+	}	
+}

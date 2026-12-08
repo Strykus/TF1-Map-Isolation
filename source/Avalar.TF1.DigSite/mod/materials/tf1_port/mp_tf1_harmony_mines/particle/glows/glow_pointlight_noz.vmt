@@ -1,0 +1,11 @@
+"spritecard"
+{
+	"$basetexture" "tf1_port/mp_tf1_harmony_mines/particle/glows/glow_pointlight"
+	//$additive 1
+	"$additive" "1"
+	$muloutputbyalpha 1
+
+	$ignorez 1
+	$depthblend 0
+
+}

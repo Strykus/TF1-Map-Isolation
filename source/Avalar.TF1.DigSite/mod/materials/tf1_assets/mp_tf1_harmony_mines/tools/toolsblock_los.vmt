@@ -1,0 +1,10 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/tools/toolsblock_los"
+	"srgb?$basetexture" "tools/toolsblock_LOS-dx10"
+	"$translucent" 1
+	"%compileBlockLOS" 1
+	"%compileNodraw" 1
+	"%compileDetail" 1
+	"%keywords" "tools"
+}

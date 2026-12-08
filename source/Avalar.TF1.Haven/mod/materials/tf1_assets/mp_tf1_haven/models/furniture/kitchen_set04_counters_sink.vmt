@@ -1,0 +1,21 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\furniture\kitchen_set04_counters_sink_col"
+	"$bumpmap" "models\furniture\kitchen_set04_counters_sink_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\furniture\kitchen_set04_counters_sink_spc"
+	"$reflectiontintshininess" "models\furniture\kitchen_set04_counters_sink_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.6 0.6 0.6]"
+	"$EnvmapSharpnessBias" "1"
+	"$specularboost" "1.25"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\furniture\kitchen_set04_counters_sink_exp"
+}

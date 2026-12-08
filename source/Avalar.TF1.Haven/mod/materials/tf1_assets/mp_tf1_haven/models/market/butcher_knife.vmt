@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/market/butcher_knife"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\market\butcher_knife_nml"
+}

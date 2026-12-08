@@ -1,0 +1,23 @@
+"UnlitTwoTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/hvs/screens/monitor_orange_col"
+	"$additive" 1
+	"$color" "[1 .8 0]"
+	"$Texture2" "tf1_assets/mp_tf1_haven/hvs/screens/scanline"
+	"$translucent" 1
+
+			
+	"Proxies"
+	{
+		//Horizontal movement speed 
+		"UniformNoise"
+		{
+			"minVal" .8
+			"maxVal" 1
+			"resultVar" "$alpha"
+		}
+
+	}
+}
+
+

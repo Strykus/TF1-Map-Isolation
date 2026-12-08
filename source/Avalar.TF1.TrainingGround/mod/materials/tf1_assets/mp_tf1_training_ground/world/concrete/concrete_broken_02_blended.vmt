@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_broken_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/concrete/concrete_broken_01_nml"
+	"$surfaceprop" "concrete"
+}

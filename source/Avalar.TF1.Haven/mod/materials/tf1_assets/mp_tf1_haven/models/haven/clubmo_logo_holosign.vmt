@@ -1,0 +1,21 @@
+"UnlitTwoTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/haven/clubmo_logo_col"
+	"$Texture2" "tf1_assets/mp_tf1_haven/effects/dev_scanline_light"
+//	"selfillum" "1"
+//	"$selfillumtint" "[2 2 2]"
+	
+//	"$surfaceprop" "glass"
+//	"$translucent" "1"
+	"$additive" "1"
+	
+	"Proxies"
+	{
+		"TextureScroll"
+        {
+            "texturescrollvar" "$texture2transform"
+            "texturescrollrate" "8"
+			"texturescrollangle" "90"
+        }
+	}
+}

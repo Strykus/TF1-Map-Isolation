@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "world\utility\industrial_control_panels_03_col"
+	"$bumpmap" "world\utility\industrial_control_panels_03_nml"
+	"$surfaceprop" "Metal_Box"
+}

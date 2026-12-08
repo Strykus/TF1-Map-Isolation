@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$decal" "1"
+	"$decalscale" ".25"
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/colony/colony_panel_decals_col"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/models/colony/colony_panel_decals_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_harmony_mines/models/colony/colony_panel_decals_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininessoverridevalue" "1"
+}

@@ -1,0 +1,15 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$decal" "1"
+	"$decalscale" "0.25"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/signs/sign_direction_col"
+	"$translucent" "1"
+	"$envmaplightscale" ".95"
+}

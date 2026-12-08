@@ -1,0 +1,13 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/imc_base/footer_imc_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/imc_base/footer_imc_01_nml"
+	//Start of freehand input from reVaMpT//
+
+	"$VERTCOLOR_IS_TINT" 1
+}

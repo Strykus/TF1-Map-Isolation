@@ -1,0 +1,47 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_training_ground/world/mud/titan_footprints_mud_01_bm"
+	"$surfaceprop" "mud"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/mud/titan_footprints_mud_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/mud/titan_footprints_mud_01_nml"
+	"$specularboost" "1"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/mud/titan_footprints_mud_01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/world/mud/titan_footprints_mud_01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "-1.5"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "2"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "1.37"
+	"$shininess" "world\mud\titan_footprints_mud_01_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "8"
+	"$detailnormal" "tf1_assets/mp_tf1_training_ground/world/detail/sand_mud_beach_01_dm_nml"
+	"$detailnormalmode" "1"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1 1 1]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "mud"
+	"$basetexture2" "tf1_assets/mp_tf1_training_ground/world/mud/titan_footprints_mud_02_col"
+	"$bumpmap2" ""
+	"$specularboost2" "5"
+	"$reflectiontint2" "tf1_assets/mp_tf1_training_ground/world/mud/titan_footprints_mud_02_spc"
+	"$reflectiontintshininess2" "tf1_assets/mp_tf1_training_ground/world/mud/titan_footprints_mud_02_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "10"
+	"$fresnelcurvesharpness2" "1"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\mud\titan_footprints_mud_02_exp"
+	"$envmapLightScale2" ".95"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[1 1 1]"
+	"$speculartint2" "[1 1 1]"
+	
+}

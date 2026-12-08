@@ -1,0 +1,15 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nocull" "1"
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"%compilePassBullets" "1"
+
+	"$surfaceprop" "foliage"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/foliage/bush_green_red01_mip0"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/foliage/tree_redwood01_needles_nml"
+	"$alphatest" "1"
+}

@@ -1,0 +1,13 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "world\street_utilities\street_utility_white_lines_large_01_col"
+	"$bumpmap" "world\street_utilities\street_utility_white_lines_large_01_nml"
+
+//	"$vertexcolor" "1"
+//	"$vertexalpha" "1"
+	"$translucent" 1
+	"$decal" 1
+	"$decalscale" 0.25
+
+	"$surfaceprop" "Metal_Box"
+}

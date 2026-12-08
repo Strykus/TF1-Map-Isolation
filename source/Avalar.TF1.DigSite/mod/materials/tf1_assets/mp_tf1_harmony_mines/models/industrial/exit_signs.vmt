@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/industrial/exit_signs_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/models/industrial/exit_signs_nml"
+}

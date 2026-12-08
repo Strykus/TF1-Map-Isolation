@@ -1,0 +1,8 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "plastic"
+	"$basetexture" "models\industrial\exit_signs_alpha_col"
+}

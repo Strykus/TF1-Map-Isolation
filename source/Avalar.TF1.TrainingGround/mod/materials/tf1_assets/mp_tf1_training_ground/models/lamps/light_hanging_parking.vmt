@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/lamps/light_hanging_parking_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/lamps/light_hanging_parking_nml"
+}

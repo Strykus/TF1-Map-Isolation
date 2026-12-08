@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\market\market_seafood01_col"
+	"$bumpmap" "models\market\market_seafood01_nml"
+
+	"$surfaceprop" "flesh"
+
+}

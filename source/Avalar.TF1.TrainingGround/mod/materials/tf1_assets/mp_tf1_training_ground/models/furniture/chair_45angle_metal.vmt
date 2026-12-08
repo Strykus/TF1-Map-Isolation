@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/furniture/chair_45angle_metal_col"
+	"$surfaceprop" "default"
+}

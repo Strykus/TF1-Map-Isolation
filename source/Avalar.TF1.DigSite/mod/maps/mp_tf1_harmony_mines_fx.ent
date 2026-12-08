@@ -1,0 +1,7041 @@
+ENTITIES01
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-5828 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-5860 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_2"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-5892 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_3"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-5924 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_4"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-5644 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-5676 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_2"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-5708 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_3"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-5740 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_4"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-6020 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-6052 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_2"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-6084 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_3"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-6116 -8676 -1408"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_VDU"
+"targetname" "info_particle_system_4"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 45.526"
+"origin" "-2794.66 -2877.13 567.843"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_wide"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 45.526"
+"origin" "-2817.08 -2854.3 567.843"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_wide"
+"targetname" "info_particle_system_2"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 45.526"
+"origin" "-2839.5 -2831.47 567.843"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_wide"
+"targetname" "info_particle_system_3"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 45.526"
+"origin" "-2861.91 -2808.63 567.843"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_wide"
+"targetname" "info_particle_system_4"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -45"
+"origin" "-3494.6 -3497.44 989.59"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -45"
+"origin" "-3058.15 -3060.99 866.215"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-3831.54 -4139.67 744.59"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-4136.21 -3834.99 744.59"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-3171.9 -3307.32 887.715"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-3304.93 -3174.3 887.715"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-3281.85 -3581.14 878.465"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-3573.36 -3289.64 878.465"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-3610.84 -3411.62 887.715"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-3408.61 -3613.86 887.715"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-4.2965e-031 -45 -180"
+"origin" "-3339.84 -3523.34 511.84"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-4.2965e-031 -45 -180"
+"origin" "-3513.53 -3349.49 511.84"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-4.2965e-031 -45 -180"
+"origin" "-3128.78 -2964.92 511.84"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-4.2965e-031 -45 -180"
+"origin" "-2955.09 -3138.77 511.84"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-4.2965e-031 -45 -180"
+"origin" "-2636.46 -2472.6 511.715"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-4.2965e-031 -45 -180"
+"origin" "-2462.77 -2646.45 511.715"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-4.2965e-031 -45 -180"
+"origin" "-2914.36 -2750.49 511.59"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-4.2965e-031 -45 -180"
+"origin" "-2740.67 -2924.35 511.59"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-3281.77 -3581.06 584.34"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-3573.27 -3289.56 584.34"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-3188.52 -2904.8 584.215"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-2897.1 -3196.39 878.34"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-3188.61 -2904.89 878.34"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-2897.02 -3196.31 584.215"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-2973.57 -2690.03 584.215"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-2682.15 -2981.61 878.34"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-2973.65 -2690.11 878.34"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-2682.07 -2981.54 584.215"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-2697.45 -2414.09 584.215"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-2406.02 -2705.67 878.34"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-2697.53 -2414.16 878.34"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-2405.95 -2705.59 584.215"
+"targetname" "warning_light_excavate_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-3915.53 -3614.48 1255.72"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-3914.64 -3613.6 417.34"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-3610.06 -3918.19 417.215"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-3610.94 -3919.07 1255.59"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 135"
+"origin" "-3881.68 -3648.16 1255.72"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-3644.88 -3885.13 1255.59"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "90 0 -45"
+"origin" "-2790.51 -2793.53 869.34"
+"targetname" "warning_light_excavate_fx_blink"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-2781.62 -2711.36 573.843"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_wide"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-2758.99 -2733.99 573.843"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_wide"
+"targetname" "info_particle_system_2"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-2736.36 -2756.62 573.843"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_wide"
+"targetname" "info_particle_system_3"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -135"
+"origin" "-2713.74 -2779.24 573.843"
+"effect_name" "mp_tf1_harmony_mines_glow_imc_light03_wide"
+"targetname" "info_particle_system_4"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-4.2965e-031 180 180"
+"origin" "-2268.35 -2030.01 509.215"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-4.2965e-031 -90 180"
+"origin" "-2027.35 -2271.01 509.215"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "0.0818625 -70.3125 0.0573376"
+"origin" "-3925.18 -3711.44 602.806"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.25"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-1355.75 -4064 485.5"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "-2524 -4509.13 692"
+"targetname" "warning_light_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "-1720 -4381.13 688"
+"targetname" "warning_light_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 180 -3.9122e-015"
+"origin" "-2677.89 -4451.33 593.106"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light_orange"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-1756.39 -3577.83 309.106"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.25"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-1821 -5562.75 593.5"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.25"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-1821 -5416.75 303.5"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light_orange"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 3.50835e-015"
+"origin" "-1378.88 -4064 544"
+"targetname" "warning_light_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 90"
+"origin" "-1748 -3794.88 304"
+"targetname" "warning_light_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-2524.39 -4532.83 309.106"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "-1860 -4381.13 400"
+"targetname" "warning_light_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-1.96115e-006 90 -180"
+"origin" "-2056 -4864 460.75"
+"targetname" "warning_light_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-1.96115e-006 90 -180"
+"origin" "-2056 -5120 460.75"
+"targetname" "warning_light_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-1.96115e-006 90 -180"
+"origin" "-2232 -5120 460.75"
+"targetname" "warning_light_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-1.96115e-006 90 -180"
+"origin" "-2232 -4864 460.75"
+"targetname" "warning_light_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "3.50835e-015 90 90"
+"origin" "-1821 -3752 664"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "2.48078e-015 180 45"
+"origin" "-1904 -3600.38 673.621"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "2.48078e-015 180 45"
+"origin" "-2104 -3586.38 659.621"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "2.48078e-015 180 45"
+"origin" "-2304 -3586.38 659.621"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-4.2965e-031 -90 -180"
+"origin" "-2016 -4480 749"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-4.2965e-031 -90 -180"
+"origin" "-2272 -4480 749"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-34.0274 137.53 90"
+"origin" "-855.704 -4024.86 912.169"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-48.1151 90 -180"
+"origin" "-2144 -5439 276"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light_orange"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-1424.61 -1871.17 613.106"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 134.748 -3.9122e-015"
+"origin" "-1604.54 -1943.6 614.773"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "0.6"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-1572.65 -1383.17 424.376"
+"effect_name" "mp_tf1_harmony_mines_airbase_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-90 0 3.50835e-015"
+"origin" "-1259 -2600 688"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-1173 -2600 688"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-1527.39 -3044.83 337.106"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "90 0 -3.50835e-015"
+"origin" "-1149 -2736 748"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-90 0 3.50835e-015"
+"origin" "-979 -2652 572"
+"effect_name" "mp_tf1_harmony_mines_track_light_orange"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.25"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-2368 -165.25 337.5"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-2810.5 944 341"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-3168 1285.5 341"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "0.6"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-1770 164.3 703.999"
+"effect_name" "mp_tf1_harmony_mines_airbase_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 45 -3.9122e-015"
+"origin" "-770.109 968.09 642.019"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 45 -3.9122e-015"
+"origin" "-866.109 1064.09 642.019"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -135 -3.9122e-015"
+"origin" "-897.061 942.939 645"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -45 -3.9122e-015"
+"origin" "-998.939 688.939 501"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -45 -3.9122e-015"
+"origin" "-870.939 816.939 501"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 180 -3.9122e-015"
+"origin" "-3304.5 43.0321 343.579"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 180 -3.9122e-015"
+"origin" "-3304.5 311.032 343.579"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-3205.05 -160.5 344.444"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "1.96115e-006 -59.2658 0"
+"origin" "-1736.98 1054.08 301.999"
+"targetname" "hardpoint_steam_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "1.96115e-006 -149.266 0"
+"origin" "-2030.9 457.372 446.325"
+"targetname" "hardpoint_steam_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "1.96115e-006 -59.2658 0"
+"origin" "-3257.21 1204.2 302.363"
+"targetname" "hardpoint_steam_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "1.96115e-006 30.734 0"
+"origin" "-3052.1 535.258 419.943"
+"targetname" "hardpoint_steam_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 180 -3.9122e-015"
+"origin" "-1925.5 944 341"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-1376 1282.5 501"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-2016 1285.5 193"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-3248 517.5 189"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-376 -1898.5 445"
+"effect_name" "mp_tf1_harmony_mines_airbase_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "1.073e-021 151.485 -1.75234e-005"
+"origin" "205.695 -937.551 442.96"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "2"
+"angles" "-48.1151 135 180"
+"origin" "660.127 1174.41 500"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "2"
+"angles" "-48.1151 -45 180"
+"origin" "886.401 948.133 500"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "2"
+"angles" "-48.1151 -135 180"
+"origin" "660.127 948.133 500"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "2"
+"angles" "-48.1151 -135 180"
+"origin" "685.582 973.589 1756"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "2"
+"angles" "-48.1151 -45 180"
+"origin" "860.945 973.589 1756"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "2"
+"angles" "-48.1151 135 180"
+"origin" "688.411 1146.12 1756"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-5162.5 -120 229"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-5162.5 136 229"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-5162.5 392 229"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-5162.5 648 229"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-4966.5 832 -79"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-3168 1786.5 341"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-2810.5 2048 341"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 180 -3.9122e-015"
+"origin" "-3297.5 1996 341"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-2936 1782.5 92"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-4020 1853 70"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.25"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "1536 -1581.25 773.5"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 90"
+"origin" "1536 -1227.25 2038.89"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 90"
+"origin" "1536 -1227.25 1651.65"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 90"
+"origin" "1536 -1227.25 1266.5"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 90"
+"origin" "1792 -1227.25 2038.89"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 90"
+"origin" "1792 -1227.25 1651.65"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 90"
+"origin" "1792 -1227.25 1266.5"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 3.50835e-015"
+"origin" "1468.75 -1160 2038.89"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 3.50835e-015"
+"origin" "1468.75 -1160 1651.65"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 3.50835e-015"
+"origin" "1468.75 -1160 1266.5"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "1792 -1092.75 2038.89"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "1792 -1092.75 1651.65"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "1792 -1092.75 1266.5"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "1536 -1092.75 2038.89"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "1536 -1092.75 1651.65"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "1536 -1092.75 1266.5"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 90"
+"origin" "1536.13 -1227.25 2106.02"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 90"
+"origin" "1792.13 -1227.25 2106.02"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 3.50835e-015"
+"origin" "1468.88 -1160 2106.02"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "1792.13 -1092.75 2106.02"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-90 0 -90"
+"origin" "1536.13 -1092.75 2106.02"
+"targetname" "warning_light_smokestack_fx"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "-48.1151 -144.493 180"
+"origin" "-879.663 -142.614 319"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -133.657 0"
+"origin" "-4166.22 -4172.89 140.669"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -117.214 0"
+"origin" "-3427.48 -4676.38 136.763"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -152.956 0"
+"origin" "-4591.41 -3524.77 154.026"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -157.811 0"
+"origin" "-4947.86 -2689.4 153.5"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-6.62412 89.7082 0.0336636"
+"origin" "82.8549 -3114.52 63.0443"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-3.01236 28.8723 5.53979"
+"origin" "183.024 -3437.78 19.9839"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-9.22113 90.5941 -18.7313"
+"origin" "1327.4 -2346.26 -29.6865"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "2.70885 86.5777 -22.4368"
+"origin" "1534.08 -4494.56 -58.851"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.38279 28.8686 -0.131372"
+"origin" "902.688 -1502.17 19.2399"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-6.3778 28.8801 -0.892866"
+"origin" "1086.67 -1445.77 33.2774"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "14.1232 28.5576 9.71821"
+"origin" "-181.983 -2892.5 158.508"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-8.39514e-005 -57.153 -3.32588e-005"
+"origin" "-682.035 -2254.08 224.999"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-5.76314 -57.153 3.62753"
+"origin" "-866.591 279.57 236.327"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-3.88672 89.5472 -3.3438"
+"origin" "1094.45 -1743.78 216.118"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "-3.50835e-015 180 -90"
+"origin" "-479.579 -4965.95 379.907"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "-3.50835e-015 180 -90"
+"origin" "-688.325 -4972.1 396.071"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.5"
+"angles" "-3.50835e-015 180 -90"
+"origin" "-1072.43 -4968.71 413.407"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-5.58837 70.808 2.91722"
+"origin" "-530.908 -790.488 529.835"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "1.17719 -56.714 1.29667"
+"origin" "-669.207 -721.717 235.296"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "4.25774 -56.111 11.08"
+"origin" "60.7906 2471.92 244.525"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0.43735 89.7118 -1.96601"
+"origin" "1011.93 613.612 202.667"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-21.0831 90.455 2.32673"
+"origin" "991.938 -787.945 149.718"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-4.41866 91.1246 -6.37714"
+"origin" "1007.22 -537.433 199.553"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "9.04128 -173.704 3.06743"
+"origin" "1096.44 -407.724 219.529"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "11.9363 -62.009 -5.30446"
+"origin" "-250.103 177.445 376.192"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "0.00460734 -88.982 7.22744e-005"
+"origin" "-638.232 1870.31 224.202"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 171.109 0"
+"origin" "-952.817 1998.82 225"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-2.58202e-005 -82.463 -1.64438e-005"
+"origin" "-4.94395 796.189 224.999"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "1.34295e-021 -17.863 2.1932e-005"
+"origin" "-105.185 884.581 224.999"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-2.57093 35.161 10.1917"
+"origin" "-2943.81 -3756.91 620.928"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "3.82732e-006 -17.863 0.000121051"
+"origin" "-381.524 668.464 368.999"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-72.7055 8.28296e-015 -2.3678"
+"origin" "852.49 192.537 206.726"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-20.9269 -61.226 0.675865"
+"origin" "-1830.57 917.129 1533.85"
+"effect_name" "mp_tf1_harmony_mines_hood_light_warm"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "577 -230 442"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "577 -108 446"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "577 6 444"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "577 122 444"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -141.669 -3.9122e-015"
+"origin" "1174.01 -282.217 426"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -153.691 -3.9122e-015"
+"origin" "1087.1 -62.4432 444"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 180 -3.9122e-015"
+"origin" "-369 -2440 344"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-473 -2356 342"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-743 -2630 330"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 90 -3.9122e-015"
+"origin" "-478 -2669 344"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -45.41 -3.9122e-015"
+"origin" "-4776.07 -1417.35 176"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -45.41 -3.9122e-015"
+"origin" "-4858.07 -1497.35 176"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -25.206 -3.9122e-015"
+"origin" "-4056.57 -850.592 246"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "48.1151 -34.779 -3.9122e-015"
+"origin" "-4129.43 -973.953 246"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.75"
+"angles" "48.1151 16.703 -3.9122e-015"
+"origin" "-4612.61 -607.9 3173"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.75"
+"angles" "48.1151 16.703 -3.9122e-015"
+"origin" "-4457.7 -1124.16 3173"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.75"
+"angles" "48.1151 16.703 -3.9122e-015"
+"origin" "-4765.52 -98.346 3173"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.75"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-4503 -2660.5 3407"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.75"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-4503 -3199.5 3407"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.75"
+"angles" "48.1151 -1.74653e-015 -3.9122e-015"
+"origin" "-4503 -2128.5 3407"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.75"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-3948.5 1775 3711"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.75"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-4487.5 1775 3711"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1.75"
+"angles" "48.1151 -90 -3.9122e-015"
+"origin" "-3416.5 1775 3711"
+"effect_name" "mp_tf1_harmony_mines_industrial_wall_light"
+"targetname" "info_particle_system_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "8.68666 -90 -5.36018e-016"
+"origin" "-1536.63 622.636 651.416"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -102.559 0"
+"origin" "-1561.19 621.126 652.21"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_2"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "10.9894 -90 -6.81281e-016"
+"origin" "-1559.36 622.524 628.209"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_3"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -101.65 0"
+"origin" "-1536.65 620.859 627.71"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_4"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -13.876 0"
+"origin" "-2026 342 651"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_9"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "9.38861 -1.3347 -0.217766"
+"origin" "-2026 344 627"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_10"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "9.51489 -1.3352 -0.220756"
+"origin" "-2027 367 651"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_11"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -12.968 0"
+"origin" "-2025 367 627"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_12"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-10.7444 179.679 0.0598699"
+"origin" "-2957.01 503.455 779.847"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_13"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -174.557 0"
+"origin" "-2955.25 503.126 755.21"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_14"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -165.922 0"
+"origin" "-2954.49 527.323 779.71"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_15"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-8.91566 -177.548 -0.380261"
+"origin" "-2955.1 527.129 756.911"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_16"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -174.557 0"
+"origin" "-2955.13 730.751 755.21"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_17"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-8.79504 179.681 0.0488119"
+"origin" "-2956.03 731.08 779.776"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_18"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -165.922 0"
+"origin" "-2954.36 754.948 779.71"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_19"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-7.29031 -177.558 -0.310093"
+"origin" "-2954.74 754.754 755.242"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_20"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -76.503 0"
+"origin" "-3533.8 1894.14 968.835"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_21"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -90 0"
+"origin" "-3533.99 1891.29 944.335"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_22"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -78.82 0"
+"origin" "-3509.78 1891.42 944.335"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_23"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -86.327 0"
+"origin" "-3509.82 1890.89 968.835"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_24"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -86.327 0"
+"origin" "-3765.32 1890.65 968.835"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_29"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -78.82 0"
+"origin" "-3765.28 1891.18 944.335"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_30"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -90 0"
+"origin" "-3789.49 1891.05 944.335"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_31"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -76.503 0"
+"origin" "-3789.3 1893.9 968.835"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_32"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "11.4196 -90 -7.08657e-016"
+"origin" "-3186.03 2114.7 845.729"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_33"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -101.65 0"
+"origin" "-3186.05 2113.36 821.96"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_34"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "8.62954 -90 -5.32439e-016"
+"origin" "-3208.74 2114.83 821.425"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_35"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "4.59566 -98.462 -1.02602"
+"origin" "-3210.38 2113.54 844.728"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_36"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "4.59566 -96.948 -1.02602"
+"origin" "-2855.7 2113.26 844.728"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_41"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "8.62954 -90 -5.32439e-016"
+"origin" "-2854.74 2114.57 821.425"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_42"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -101.65 0"
+"origin" "-2832.05 2113.11 821.96"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_43"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "11.4196 -90 -7.08657e-016"
+"origin" "-2830.78 2114.45 845.729"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_44"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 81.7683 0"
+"origin" "-2920.65 1599.71 994.874"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_45"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "7.50235 95.923 0.776073"
+"origin" "-2944.96 1598.61 994.9"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_46"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "9.76242 88.648 -1.42629"
+"origin" "-2921.51 1599.66 971.325"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_47"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "7.50235 85.9472 0.776073"
+"origin" "-2945.39 1598.37 972.525"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_48"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "2.28384 76.383 2.0496"
+"origin" "-3171.96 1599.27 972.295"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_49"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "13.8666 88.6276 -1.52597"
+"origin" "-3147.51 1598.8 970.653"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_50"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "11.245 92.9847 0.972754"
+"origin" "-3171.15 1598.93 995.145"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_51"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 81.7683 0"
+"origin" "-3146.66 1599.59 994.874"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_52"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "3.84565 -102.588 -0.858022"
+"origin" "-1480.19 -2158.43 1049.18"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_53"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "9.58641 -90 -5.92538e-016"
+"origin" "-1480.11 -2157.91 1024.99"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_54"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -101.65 0"
+"origin" "-1457.42 -2156.14 1025.35"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_55"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "12.6376 -90 -7.86628e-016"
+"origin" "-1457.4 -2157.55 1049.2"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_56"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "9.58641 -90 -5.92538e-016"
+"origin" "-1350.98 -2157.16 1020.62"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_57"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -101.65 0"
+"origin" "-1328.05 -2157.39 1020.98"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_58"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "3.84565 -102.588 -0.858022"
+"origin" "-1351.07 -2157.68 1044.81"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_59"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "12.6376 -90 -7.86628e-016"
+"origin" "-1328.28 -2157.68 1044.83"
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_60"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-0 45.1349 0"
+"origin" "-3861.61 -3862.63 687.451"
+"start_active" "0"
+
+"effect_name" "mp_tf1_harmony_mines_P_digger_dirt_full_ON"
+"targetname" "info_particle_system_digger_ON"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-0 45.1349 0"
+"origin" "-3576.74 -3588.64 734.951"
+"start_active" "0"
+
+"effect_name" "mp_tf1_harmony_mines_P_digger_dust_platform"
+"targetname" "info_particle_system_digger_ON_platform"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-0 45.1349 0"
+"origin" "-4110.99 -4120.39 687.326"
+"start_active" "0"
+"effect_name" "mp_tf1_harmony_mines_P_digger_dirt_poi_ON"
+"targetname" "info_particle_system_digger_ON_poi"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-2270.65 -4501.52 650.125"
+"effect_name" "mp_tf1_harmony_mines_P_rock_crusher_dirtfall_ON"
+"targetname" "info_particle_system_clientside_crusher_dirtfall_2"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2150.51 -4503.4 242.375"
+"effect_name" "mp_tf1_harmony_mines_P_rock_crusher_floor_ON"
+"targetname" "info_particle_system_clientside_crusher_floor_1"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2150.39 -4400.65 378.375"
+"kill_for_replay" "1"
+"effect_name" "P_mine_rock_crusher_ON_side"
+"targetname" "info_particle_system_clientside_crusher_side_1"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-0 -90 0"
+"origin" "-2150.26 -4646.02 378.375"
+"kill_for_replay" "1"
+"effect_name" "mp_tf1_harmony_mines_P_rock_crusher_ON_side"
+"targetname" "info_particle_system_clientside_crusher_side_2"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2150.63 -4509.01 411.875"
+"effect_name" "mp_tf1_harmony_mines_P_rock_crusher_ON"
+"targetname" "info_particle_system_clientside_crusher_top"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_target_fx_clientside"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-2017.14 -4504.39 650.125"
+"effect_name" "mp_tf1_harmony_mines_P_rock_crusher_dirtfall_ON"
+"targetname" "info_particle_system_clientside_crusher_dirtfall_1"
+"classname" "info_target_clientside"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3927.77 -3571.81 72.9594"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_1"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4409.03 -3298.75 114.944"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_2"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3896.63 -3076.92 23.477"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_3"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4328.74 -2799.73 38.2936"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_4"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4408.52 -2271.69 7.36036"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_5"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4175.77 -1575.96 43.3028"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_6"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4534.22 -1177.82 88.1904"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_7"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4775.97 -680.531 20.815"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_8"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4679.12 -121.564 -58.9649"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_9"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4678.11 505.097 -136.953"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_10"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4689.09 1237.25 -218.848"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_11"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4218.58 1083.52 -218.829"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_12"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3743.84 1289.36 -218.827"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_13"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4308.8 1611.52 -192.001"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_14"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3498.5 199.801 80.001"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_15"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3489.48 -222.23 147.645"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_16"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "835.659 -4735.13 -48.8718"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_17"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "1331.22 -4543.73 -48.8748"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_18"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "888.735 -4219.14 -48.8788"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_19"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "1364.09 -4025.57 -48.8781"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_20"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "1307.16 -3551.35 -48.8648"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_21"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "823.017 -3742.34 -49.8252"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_22"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "841.562 -3240.72 -32.0047"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_23"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "1281.8 -3007.96 -48.8816"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_24"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "1141.88 -2502.47 -64.1023"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_25"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "883.103 -473.394 192.03"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_26"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "759.684 -14.2125 194.916"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_27"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "696.679 503.858 192.164"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_28"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "2096.83 941.135 81.9264"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_29"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "2095.89 1480.77 74.0706"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_30"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "2213.99 1990.14 74.0443"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_31"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "2092.46 2505.38 74.071"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_32"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "1716.23 2146.21 74.0553"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_33"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "1603.16 1607.75 106.749"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_34"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "1592.73 1145.94 132.201"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_35"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "1409.12 2554.02 94.5196"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_36"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-439.075 981.745 223.784"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_37"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-781.667 605.3 225.005"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_38"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1141.52 237.095 220.35"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_39"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2194.63 -489.229 217.214"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_40"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1641.97 -475.062 223.996"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_41"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1177.56 -596.853 222.014"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_42"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-987.851 -1081.5 209.468"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_43"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1044.79 -1579.92 207.212"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_44"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-755.916 -1951.66 227.522"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_45"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1538.84 -1688.17 201.529"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_47"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2006.38 -1940.59 208.455"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_48"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-87.4244 554.186 367.999"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_49"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "323.356 -4612.24 -32.0002"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_51"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "409.397 -4090.95 -8.0195"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_52"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.13221 89.9724 1.39866"
+"origin" "529.938 -2732.79 20.4802"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_53"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "0.528542 90.1448 15.3216"
+"origin" "-371.218 -3930.91 116.339"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_55"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "1.8201 93.9287 -1.47526"
+"origin" "-1726.18 -4929.15 206.065"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_58"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0.886366 93.9984 -2.97939"
+"origin" "-2252.79 -4879.88 184.655"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_59"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0.886366 93.9984 -2.97939"
+"origin" "-2776.92 -4751.77 162.32"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_60"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.8163 94.0468 -3.45378"
+"origin" "-3221.06 -4579.9 140.303"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_61"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "3.57517 92.9948 -11.0526"
+"origin" "-3389.36 -3330.74 33.5368"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_62"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "2.42601 93.0989 -5.16933"
+"origin" "-3466.96 -4180.72 155.259"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_63"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.79132 89.6113 8.50684"
+"origin" "-414.087 -3390.27 142.399"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_64"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-4.97979 90 2.81016"
+"origin" "-830.574 -3694.96 169.102"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_65"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-6.37392 90 -1.09905"
+"origin" "-948.309 -3228.82 192.564"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_66"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-612.36 -4379.74 157.857"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_56"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-5.60699 90.1634 0.521736"
+"origin" "-1434.32 -3242.78 188.116"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_57"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90.2144 0"
+"origin" "-2058.28 -3189.77 159.943"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_67"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.78681 93.3887 -0.105795"
+"origin" "-998.857 -1281.79 207.404"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_flat_mines"
+"targetname" "info_particle_system_clientside_69"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "15 20 -9.40061e-016"
+"origin" "-1708.26 -2713.06 897.21"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_73"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 9.0317 0"
+"origin" "-2589.83 -4103.54 698.212"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_75"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 30 0"
+"origin" "-2516.99 -3833.39 778.362"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_76"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 30 0"
+"origin" "-2262.86 -3759.09 782.278"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_78"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "15 30 -9.40061e-016"
+"origin" "-2062.93 -3758.6 782.315"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_81"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -21.254 0"
+"origin" "-3518.34 -2106.2 569.477"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_82"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -36.732 0"
+"origin" "-3909.01 -700.848 650.15"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_83"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -8.138 0"
+"origin" "-2868.3 1872.3 498.36"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_84"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -7.8728 0"
+"origin" "-1303.83 757.4 905.886"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_85"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -131.926 0"
+"origin" "1792.59 -1160.32 2096"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_plume_XLG_dark"
+"targetname" "info_particle_system_clientside_87"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2103.76 -3645.99 710.13"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_manhole"
+"targetname" "info_particle_system_clientside_88"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2302.3 -3647.15 709.679"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_manhole"
+"targetname" "info_particle_system_clientside_89"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 45 0"
+"origin" "-3012.49 -2678.51 834.516"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_fan_1"
+"targetname" "info_particle_system_clientside_91"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3839.26 -2252.84 176"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_92"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2125.3 -973.542 692.873"
+
+"effect_name" "mp_tf1_harmony_mines_mine_steam_slow_down"
+"targetname" "info_particle_system_clientside_94"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2427.54 -980.567 690.426"
+
+"effect_name" "mp_tf1_harmony_mines_mine_steam_slow_down"
+"targetname" "info_particle_system_clientside_95"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1534.39 -2586.71 683.037"
+
+"effect_name" "mp_tf1_harmony_mines_mine_steam_slow_down"
+"targetname" "info_particle_system_clientside_97"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2011.85 -3888.42 190"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_98"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2522.91 -3887.08 192"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_99"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2540.32 618.093 508.587"
+
+"effect_name" "mp_tf1_harmony_mines_mine_steam_slow_down"
+"targetname" "info_particle_system_clientside_101"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2546.18 429.284 178"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_102"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 30 0"
+"origin" "-2097.24 -3758.33 782.485"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_77"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2167.17 -3880.8 639.999"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_79"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "15 14.0694 -9.40061e-016"
+"origin" "-1751.32 -2713.1 897.058"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_74"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1528.76 -2648.36 224.5"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_manhole"
+"targetname" "info_particle_system_clientside_80"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4238.64 190.46 253.484"
+
+"effect_name" "mp_tf1_harmony_mines_mine_steam_slow_down_warm"
+"targetname" "info_particle_system_clientside_115"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4237.46 -38.0749 254.094"
+
+"effect_name" "mp_tf1_harmony_mines_mine_steam_slow_down_warm"
+"targetname" "info_particle_system_clientside_116"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-3512.81 86.0104 78"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_117"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-3659.46 79.1852 78.0003"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_118"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-3501.04 297.671 77.9999"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_119"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2192.18 435.262 176"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_107"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-3192.44 -242.875 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_108"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-4268.95 1943.38 -48"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_109"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-4035.06 1942.74 -47.9996"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_110"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3047.09 215.217 80.0009"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_111"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "3.44266 89.6778 -5.35026"
+"origin" "-3979.06 -396.359 91.4548"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_112"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3014.27 -3677.52 622.416"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_90"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-607.842 -1380.21 508"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_103"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-606.659 -1214.01 508"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_104"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-376.795 -1776.79 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_105"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-326.649 -1494.67 695.315"
+
+"effect_name" "mp_tf1_harmony_mines_mine_steam_slow_down"
+"targetname" "info_particle_system_clientside_106"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-328.08 -1311.78 696.318"
+
+"effect_name" "mp_tf1_harmony_mines_mine_steam_slow_down"
+"targetname" "info_particle_system_clientside_113"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2201.28 -257.373 504.85"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_114"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2503.8 -263.412 512.188"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_vent_128"
+"targetname" "info_particle_system_clientside_120"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "20 -60 -1.27694e-015"
+"origin" "-1739.44 1055.85 302.216"
+
+"effect_name" "mp_tf1_harmony_mines_P_steam_leak_LG_mine"
+"targetname" "info_particle_system_clientside_121"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "40 -170 -2.94386e-015"
+"origin" "-920.201 1084.25 338.634"
+
+"effect_name" "mp_tf1_harmony_mines_P_steam_leak_LG_mine"
+"targetname" "info_particle_system_clientside_122"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "40 90 -2.94386e-015"
+"origin" "-848.138 1062.59 335.571"
+
+"effect_name" "mp_tf1_harmony_mines_P_steam_leak_LG_mine"
+"targetname" "info_particle_system_clientside_123"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-328.318 -936.816 701.693"
+
+"effect_name" "mp_tf1_harmony_mines_mine_steam_slow_down"
+"targetname" "info_particle_system_clientside_124"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "210.353 -321.449 224.002"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_125"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-187.093 -896.072 368"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_126"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1339.83 -2393.12 368"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_127"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2024.36 -2029.08 590.4"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_128"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-10 -44.996 6.18618e-016"
+"origin" "-2014.97 454.925 408.631"
+
+"effect_name" "mp_tf1_harmony_mines_P_steam_leak_LG_mine"
+"targetname" "info_particle_system_clientside_93"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "40 -130 -2.94386e-015"
+"origin" "-1768.71 466.02 455.306"
+
+"effect_name" "mp_tf1_harmony_mines_P_steam_leak_LG_mine"
+"targetname" "info_particle_system_clientside_129"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "40 160 -2.94386e-015"
+"origin" "-2848.62 1825.82 347.244"
+
+"effect_name" "mp_tf1_harmony_mines_P_steam_leak_LG_mine"
+"targetname" "info_particle_system_clientside_130"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "29.9737 83.8196 -3.09678"
+"origin" "-1484.22 -4506.44 581.394"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_131"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "18.7371 84.3484 -1.82081"
+"origin" "-1505.63 -4506.89 582.062"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_132"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "18.7371 84.3484 -1.82081"
+"origin" "-1507.76 -4502.9 604.812"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_133"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "17.0769 82.6164 -1.59366"
+"origin" "-1483.44 -4497.65 603.991"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_134"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "29.9737 83.8196 -3.09678"
+"origin" "-1719.1 -4510.19 581.394"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_135"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "18.7371 84.3484 -1.82081"
+"origin" "-1741.89 -4510.65 582.062"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_136"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "18.7371 84.3484 -1.82081"
+"origin" "-1744.02 -4506.65 604.812"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_137"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "17.0769 82.6164 -1.59366"
+"origin" "-1719.69 -4501.4 603.991"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_138"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "58.0683 110 -5.62946e-015"
+"origin" "-616.052 -1294.93 376.316"
+
+"effect_name" "mp_tf1_harmony_mines_P_steam_leak_LG_mine"
+"targetname" "info_particle_system_clientside_139"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "9.21649 87.0846 -24.2115"
+"origin" "-4397.72 -260.976 -43.2455"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_100"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2006.95 -1282.86 366"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_140"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3173.94 -1151 156.811"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_141"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3172.28 -1662.98 159.543"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_142"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2849.76 -812.616 224.001"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_143"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2451.12 -2316.74 235.536"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_144"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2887.31 -2119.74 196.225"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_145"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-176.893 -1368.07 224.001"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_146"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1398.96 -2134.41 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_147"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1557.51 -2582.19 224.703"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_256"
+"targetname" "info_particle_system_clientside_148"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.78681 93.3887 -0.105795"
+"origin" "-1335.9 926.323 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_149"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.78681 93.3887 -0.105795"
+"origin" "-1335.78 926.198 379.375"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_150"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-607.741 -123.001 557.405"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_151"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-660.587 -946.646 511.994"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_152"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3524.16 626.021 -27.0848"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_54"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.80107 90.1262 -4.00894"
+"origin" "-3028.72 1520.64 -68.6118"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_68"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.80107 90.1262 -4.00894"
+"origin" "-2495.78 1503.42 79.9888"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_71"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.80107 90.1262 -4.00894"
+"origin" "-2044.99 1718.77 82.9913"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_72"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1115.55 1470.37 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_153"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-25.3301 1278.97 209.732"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_154"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-12.7247 1749.88 248.885"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_155"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "465.854 1906.54 270.643"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_156"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "806.945 1542.27 238.281"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_157"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1607.77 -3786.9 646.661"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_158"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1549.98 -3062.79 213.988"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_159"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-815.359 -2919.56 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_160"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-656.235 -2619.42 224.724"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_161"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-427.214 -2541.81 226.723"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_162"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-664.041 -1295.14 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_163"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2320.24 -1779.17 224.001"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_164"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1329.67 -1146.84 223.999"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_165"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2754.6 -22.4738 368"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_166"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2741.97 425.115 175.999"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_167"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2332.06 -1752.47 512"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_168"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1760.21 -3566.86 189.282"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_170"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3712.87 -1881.42 175.35"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_171"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-27.646 90 1.83771e-015"
+"origin" "-99.238 -527.173 427.099"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_173"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "59.8484 203.968 368"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_174"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2357.46 -39.1049 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_175"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2367.85 -288.039 223.999"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_176"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2396.88 -1195.3 368"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_177"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-658.755 -1541.5 511.999"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_178"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1484.6 -2375.46 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_179"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1540.65 -1475.58 213.542"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_70"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1721.81 -1235.54 223.999"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_180"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-408.702 -2191.06 172.53"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_181"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1939.79 47.6941 512"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_182"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2609.31 -1068.86 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_183"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1930.25 -884.551 368"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_184"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-455.278 -477.85 534.181"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_185"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3864.77 -3859.6 585.521"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_186"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-900.651 -2594.39 390.819"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_96"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-2361.05 -735.83 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_187"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1930.69 62.3246 368"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_188"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4158.86 2073.38 -47.9999"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_189"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4032.57 381.203 80.0003"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_50"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3901.91 85.9852 79.9998"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_190"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-4861.44 833.441 -180.04"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_172"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3744.7 2062.68 -5.46726"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_191"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3433.73 2042.18 85.8303"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_192"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-3077.31 1993.77 224"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_193"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 45 0"
+"origin" "-2667.29 -3017.48 834.516"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_fan_1"
+"targetname" "info_particle_system_clientside_194"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -36.732 0"
+"origin" "-4272.63 1812.74 446.273"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_195"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1933.6 276.87 368"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_196"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-645.981 1431.41 223.172"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_197"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-1588.58 1496.2 223.999"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_198"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.99967 89.8306 4.84238"
+"origin" "726.142 -1228.83 32.7907"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_200"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-1.19544 89.9229 6.54232"
+"origin" "613.577 -1737.78 37.0224"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_201"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "4.03926 90.5239 7.74186"
+"origin" "390.408 -2213.05 48.0028"
+
+"effect_name" "mp_tf1_harmony_mines_env_mines_fog_cool_256"
+"targetname" "info_particle_system_clientside_202"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "-116.449 -2052.47 89.2596"
+
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_128_mines"
+"targetname" "info_particle_system_clientside_46"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "10 -97.57 -6.18618e-016"
+"origin" "-2347.7 -3610.8 459.908"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_203"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "20 -100 -1.27694e-015"
+"origin" "-2347.43 -3607.17 436.158"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_204"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "20 -95.96 -1.27694e-015"
+"origin" "-2324.24 -3610.28 460.158"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_205"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "20 -105.157 -1.27694e-015"
+"origin" "-2324.18 -3607.36 436.658"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_206"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "29.9737 83.8196 -3.09678"
+"origin" "-1684.72 -3744.05 440.019"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_207"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "18.7371 84.3484 -1.82081"
+"origin" "-1707.53 -3744.41 440.062"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_208"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "18.7371 84.3484 -1.82081"
+"origin" "-1709.66 -3738.66 462.062"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_209"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "17.0769 82.6164 -1.59366"
+"origin" "-1685.32 -3737.91 462.116"
+
+"effect_name" "mp_tf1_harmony_mines_flood_light_white_mines"
+"targetname" "info_particle_system_clientside_210"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 0 0"
+"origin" "-1146.69 -2768.59 1007.15"
+
+"effect_name" "mp_tf1_harmony_mines_env_steam_fan_1"
+"targetname" "info_particle_system_clientside_211"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 30 0"
+"origin" "-1231.03 -3005.64 417.231"
+
+"effect_name" "mp_tf1_harmony_mines_mine_smoke_stack_sm"
+"targetname" "info_particle_system_clientside_212"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "5030.21 -5745.77 -72.0594"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_225"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "4426.16 1718.65 -71.9605"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_215"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "6113.72 249.656 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_221"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "4511.71 -994.651 -71.9783"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_223"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "3973.94 -4013.5 -72.0265"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_226"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "5788.67 -2892.53 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_228"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "11682.3 1442.97 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_230"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "11682.5 -6146.31 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_234"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "11634.4 -2484.27 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_213"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "11249 12205.7 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_216"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "11249.2 4616.44 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_219"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "11201.1 8278.48 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_220"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "6825.66 3464.94 -72.0902"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_222"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "8645.96 9561.5 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_224"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "7504.66 14454.6 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_232"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "4772.57 12504 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_236"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "5525.45 8694.69 -72.0902"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_237"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "11682.6 -14164.4 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_240"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "11634.5 -10502.4 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_241"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -167.533 0"
+"origin" "4669.04 -13872.1 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_243"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -167.533 0"
+"origin" "8786.38 -11307.8 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_244"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -167.533 0"
+"origin" "8097.81 -14072.7 -71.8913"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines"
+"targetname" "info_particle_system_clientside_245"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -167.533 0"
+"origin" "8316.86 -8057.26 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_246"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -167.533 0"
+"origin" "9316.67 -4532.26 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_247"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -167.533 0"
+"origin" "8955.49 -378.799 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_248"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -167.533 0"
+"origin" "5319.15 -9790.88 -71.9765"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_249"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 -167.533 0"
+"origin" "4210.49 4764.05 -71.915"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_250"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "-0 90 0"
+"origin" "8244.63 6317.32 -72.0902"
+
+"in_skybox" "0"
+"effect_name" "mp_tf1_harmony_mines_env_ground_fog_far_mines_lite"
+"targetname" "info_particle_system_clientside_169"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "35 180 -2.45658e-015"
+"origin" "-2511.26 -914.785 764.547"
+
+"effect_name" "mp_tf1_harmony_mines_glow_quad_light_blue"
+"targetname" "info_particle_system_clientside_86"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "35 180 -2.45658e-015"
+"origin" "-2511.14 -1341.79 764.547"
+
+"effect_name" "mp_tf1_harmony_mines_glow_quad_light_blue"
+"targetname" "info_particle_system_clientside_199"
+"classname" "info_particle_system"
+}
+{
+"editorclass" "info_particle_system_clientside"
+"VisibilityFlags" "7"
+"start_active" "1"
+"kill_for_replay" "0"
+"in_skybox" "0"
+"ClientSide" "1"
+"scale" "1"
+"angles" "35 180 -2.45658e-015"
+"origin" "-2511.01 -1792.92 764.547"
+
+"effect_name" "mp_tf1_harmony_mines_glow_quad_light_blue"
+"targetname" "info_particle_system_clientside_214"
+"classname" "info_particle_system"
+}
+ 

@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nocull" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/handrails/steps_imc01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/handrails/steps_imc01_nml"
+	"$alphatest" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/models/handrails/steps_imc01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/models/handrails/steps_imc01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.75 0.75 0.75]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "1.75"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\handrails\steps_imc01_exp"
+}

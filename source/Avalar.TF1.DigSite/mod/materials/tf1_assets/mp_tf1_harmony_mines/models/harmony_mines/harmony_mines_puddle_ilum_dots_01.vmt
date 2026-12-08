@@ -1,0 +1,77 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+	"$additive" "1"
+
+	"$surfaceprop" "mud"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/water/harmony_mines_puddle_ilum_dots_01_col"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/water/harmony_mines_puddle_ilum_dots_01_col"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/water/harmony_mines_puddle_ilum_dots_01_col"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.435294117647059 1 0.972549019607843]"
+	"$EnvmapSharpnessBias" "-4"
+	"$specularboost" "30"
+	"$speculartint" "[0.4352941 0.4352941 1]"
+	"$shininessoverridevalue" "300"
+	"$selfillum" "1"
+	"$selfillummask" "tf1_assets/mp_tf1_harmony_mines/world/harmony_mines/water/harmony_mines_puddle_ilum_dots_01_col"
+	"$selfillumtint" "[0.1686275 0.1984314 0.1992157]"
+	//Start of freehand input from reVaMpT//
+
+	
+		"$rotatespeed" .1
+		"$translatespeed" "[1 1]"
+		"$t2scale" 1
+		
+	
+		"Proxies"
+		{
+					
+		
+			"TextureScroll"
+			{
+				"textureScrollRate" .01
+				"textureScrollAngle" 180
+				"textureScrollVar" "$translatespeed"
+			}		
+	
+			//rotate the basetexture using a variable
+			"LinearRamp"
+			{
+				"rate" .5
+				"resultVar" "$rotatespeed"
+			}
+	
+			
+			"Sine"
+			{
+				"sineMin" .4
+				"sineMax" .7
+				"sinePeriod" 100
+				"resultVar" "$t2scale"
+			}
+				
+			
+			"TextureTransform"
+			{
+				"rotateVar" "$rotatespeed"
+				"translateVar" "$translatespeed"
+				"scaleVar" "$t2scale"
+				"resultvar" "$basetexturetransform"			
+			}
+			
+			
+		}
+	
+}

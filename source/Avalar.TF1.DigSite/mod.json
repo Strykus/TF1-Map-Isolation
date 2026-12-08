@@ -1,0 +1,51 @@
+{
+  "Name": "Avalar.TF1.DigSite",
+  "Version": "1.0.4",
+  "LoadPriority": 200,
+  "RequiredOnClient": true,
+  "Description": "Titanfall 1 port of the map Dig Site in Titanfall 2",
+  "Scripts": [
+    {
+      "Path": "lobby/sh_mp_tf1_harmony_mines.gnut",
+      "RunOn": "( CLIENT || SERVER ) && MP",
+      "ClientCallback": {
+        "Before": "TF1Port_mp_tf1_harmony_mines_Register"
+      },
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_harmony_mines_Register"
+      }
+    },
+    {
+      "Path": "cl_mp_tf1_harmony_mines_lighting.nut",
+      "RunOn": "CLIENT && MP",
+      "ClientCallback": {
+        "After": "TF1Port_mp_tf1_harmony_mines_Init",
+        "Destroy": "TF1Port_mp_tf1_harmony_mines_Shutdown"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_harmony_mines_lifecycle.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Port_mp_tf1_harmony_mines_ServerInit"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_harmony_mines_evac.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1Evac_mp_tf1_harmony_mines_Init"
+      }
+    },
+    {
+      "Path": "sv_mp_tf1_harmony_mines_fastball.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "After": "TF1HarmonyFastball_Init"
+      }
+    }
+  ],
+  "Localisation": [
+    "resource/names_mp_tf1_harmony_mines_%language%.txt"
+  ]
+}

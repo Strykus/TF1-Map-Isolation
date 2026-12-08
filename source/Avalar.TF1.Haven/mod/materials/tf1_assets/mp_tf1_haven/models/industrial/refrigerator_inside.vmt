@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\industrial\refrigerator_inside_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\industrial\refrigerator_inside_nml"
+}

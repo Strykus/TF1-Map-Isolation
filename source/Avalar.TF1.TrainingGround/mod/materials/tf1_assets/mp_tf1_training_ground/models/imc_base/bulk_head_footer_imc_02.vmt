@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/imc_base/bulk_head_footer_imc_02_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/models/imc_base/bulk_head_footer_imc_02_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/models/imc_base/bulk_head_footer_imc_02_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/models/imc_base/bulk_head_footer_imc_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.501960784313725 0.501960784313725 0.501960784313725]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "10"
+	"$speculartint" "[1 1 1]"
+	"$shininessoverridevalue" "75"
+}

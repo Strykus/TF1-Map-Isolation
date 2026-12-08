@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/ceiling/ceiling_stucco_panels_dirty_4x4_col"
+	"$surfaceprop" "plaster"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/ceiling/ceiling_stucco_panels_clean_4x4_nml"
+}

@@ -1,0 +1,22 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "plastic"
+	"$basetexture" "models\lamps\office_desk_lamp_col"
+	"$bumpmap" "models\lamps\office_desk_lamp_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\lamps\office_desk_lamp_spc"
+	"$reflectiontintshininess" "models\lamps\office_desk_lamp_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "3"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\lamps\office_desk_lamp_exp"
+}

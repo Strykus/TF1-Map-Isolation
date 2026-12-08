@@ -1,0 +1,26 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "world\concrete\concrete_base_01_col"
+	"$bumpmap" "world\concrete\concrete_base_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\concrete\concrete_base_01_spc"
+	"$reflectiontintshininess" "world\concrete\concrete_base_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.1 0.1 0.1]"
+	"$EnvmapSharpnessBias" ".1"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\concrete\concrete_base_01_exp"
+	"$envmaplightscale" ".95"
+	"$detailnormal" "world\detail\concrete_01_dm_nml"
+	"$detailnormalmode" "1"
+	"$detailscale" "4"
+}

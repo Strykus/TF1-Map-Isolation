@@ -1,0 +1,47 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "asphalt"
+	"$basetexture" "world\haven\asphalt\asphalt_dark_01_col"
+	"$bumpmap" "world\haven\asphalt\asphalt_dark_01_nml"
+	"$specularboost" "2"
+	"$reflectiontint" "world\haven\asphalt\asphalt_dark_01_spc"
+	"$reflectiontintshininess" "world\haven\asphalt\asphalt_dark_01_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "-2"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\haven\asphalt\asphalt_dark_01_exp"
+	"$envmapLightScale" ".95"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1 1 1]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "asphalt"
+	"$basetexture2" "world\haven\asphalt\asphalt_sandy_01_col"
+	"$bumpmap2" "world\haven\asphalt\asphalt_sandy_01_nml"
+	"$specularboost2" "2"
+	"$reflectiontint2" "world\haven\asphalt\asphalt_sandy_01_spc"
+	"$reflectiontintshininess2" "world\haven\asphalt\asphalt_sandy_01_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" "1"
+	"$fresnelcurvesharpness2" "0.01"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininess2" "world\haven\asphalt\asphalt_sandy_01_exp"
+	"$envmapLightScale2" ".95"
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.75 0.75 0.75]"
+	"$speculartint2" "[1 1 1]"
+	
+}

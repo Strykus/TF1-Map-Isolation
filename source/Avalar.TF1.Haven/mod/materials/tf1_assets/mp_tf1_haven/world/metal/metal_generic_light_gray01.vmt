@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/world/metal/metal_generic_light_gray01"
+	"$surfaceprop" "metal"
+}

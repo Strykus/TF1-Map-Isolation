@@ -1,0 +1,23 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "models\domestic\cups_drinking_col"
+	"$bumpmap" "models\domestic\cups_drinking_nml"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\domestic\cups_drinking_spc"
+	"$reflectiontintshininess" "models\domestic\cups_drinking_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.913725490196078 1 0.964705882352941]"
+	"$EnvmapSharpnessBias" "-1"
+	"$speculartint" "[0.9137255 1 0.9647059]"
+	"$shininess" "models\domestic\cups_drinking_exp"
+}

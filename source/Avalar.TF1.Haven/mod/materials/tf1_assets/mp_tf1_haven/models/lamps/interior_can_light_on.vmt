@@ -1,0 +1,11 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "glass"
+	"$basetexture" "models\lamps\interior_can_light_on_col"
+	"$selfillum" "1"
+	"$selfillummask" "models\lamps\interior_can_light_on_ilm"
+	"$selfillumtint" "[5 5 5]"
+}

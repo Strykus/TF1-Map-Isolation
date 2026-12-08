@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "tile"
+	"$basetexture" "world\floors\tile_marble_grey_01_col"
+	"$bumpmap" "world\floors\tile_marble_grey_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\floors\tile_marble_grey_01_spc"
+	"$reflectiontintshininess" "world\floors\tile_marble_grey_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" ".75"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\floors\tile_marble_grey_01_exp"
+	//Start of freehand input from reVaMpT//
+
+	"$envmaplightscale" ".99"
+		
+}

@@ -1,0 +1,10 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/world/signs/graffiti_tags_black_01_col"
+	"$surfaceprop" "metalvent"
+		   "$vertexcolor" "1"
+   "$vertexalpha" "1"
+   "$translucent" 1
+   "$decal" 1
+   "$decalscale" 0.25
+}

@@ -1,0 +1,26 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/world/metal/metal_trim_darkbracket_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_training_ground/world/metal/metal_trim_darkbracket_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_training_ground/world/metal/metal_trim_darkbracket_01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_training_ground/world/metal/metal_trim_darkbracket_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".25"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$EnvmapSharpnessBias" "1"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\metal\metal_trim_darkbracket_01_exp"
+	"$envmaplightscale" ".95"
+}

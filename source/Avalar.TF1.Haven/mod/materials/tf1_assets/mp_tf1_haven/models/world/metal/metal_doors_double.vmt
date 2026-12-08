@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "world\metal\metal_doors_double_col"
+	"$surfaceprop" "default"
+}

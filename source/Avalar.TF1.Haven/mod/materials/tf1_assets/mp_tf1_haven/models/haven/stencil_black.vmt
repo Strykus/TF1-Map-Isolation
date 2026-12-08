@@ -1,0 +1,12 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "default"
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/haven/stencil_black"
+	"$alphatest" "1"
+}

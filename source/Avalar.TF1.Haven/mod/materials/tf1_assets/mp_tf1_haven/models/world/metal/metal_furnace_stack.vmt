@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "world\metal\metal_furnace_stack_col"
+	"$surfaceprop" "default"
+}

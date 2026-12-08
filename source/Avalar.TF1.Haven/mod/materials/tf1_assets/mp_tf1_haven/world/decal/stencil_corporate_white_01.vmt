@@ -1,0 +1,14 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$nocull" "1"
+	"$decal" "1"
+	"$decalscale" ".25"
+	"$nodecal" "1"
+	"%compilePassBullets" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "world\decal\stencil_corporate_white_01_col"
+	"$alphatest" "1"
+}

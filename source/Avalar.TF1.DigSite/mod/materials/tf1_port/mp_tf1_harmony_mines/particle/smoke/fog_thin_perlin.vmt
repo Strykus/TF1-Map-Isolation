@@ -1,0 +1,8 @@
+"SpriteCard"
+{
+	"$basetexture" "tf1_port/mp_tf1_harmony_mines/particle/smoke/fog_thin_perlin"
+	$vertexcolor 1
+	$vertexalpha 1
+	$translucent 1
+	$vertexFogAmount 1
+}

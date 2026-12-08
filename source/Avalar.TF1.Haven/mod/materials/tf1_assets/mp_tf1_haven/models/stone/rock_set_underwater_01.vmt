@@ -1,0 +1,9 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "rock"
+	"$basetexture" "models\stone\rock_set_underwater_01_col"
+	"$bumpmap" "models\stone\rock_set_underwater_01_nml"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\furniture\dining_table1_col"
+	"$surfaceprop" "default"
+	"$bumpmap" "models\furniture\dining_table1_nml"
+}

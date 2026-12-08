@@ -1,0 +1,6 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_haven/models/lamps/interior_hallway_lamp_light_on_col"
+	"$surfaceprop" "glass"
+	$color2 1.25 1.25 1.15 
+}

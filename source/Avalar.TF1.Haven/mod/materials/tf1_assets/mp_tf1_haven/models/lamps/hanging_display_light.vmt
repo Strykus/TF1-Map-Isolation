@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$nocull" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "models\lamps\hanging_display_light_col"
+	"$bumpmap" "models\lamps\hanging_display_light_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\lamps\hanging_display_light_spc"
+	"$reflectiontintshininess" "models\lamps\hanging_display_light_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" ".5"
+	"$speculartint" "[0.6745098 0.6745098 1]"
+	"$shininess" "models\lamps\hanging_display_light_exp"
+	"$selfillum" "1"
+	"$selfillummask" "models\lamps\hanging_display_light_ilm"
+	"$selfillumtint" "[1 1 1]"
+}

@@ -1,0 +1,21 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "concrete"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/rise/catwalk_barrier_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/models/rise/catwalk_barrier_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/models/rise/catwalk_barrier_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.85 0.85 0.85]"
+	"$EnvmapSharpnessBias" "-1"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\rise\catwalk_barrier_01_exp"
+}

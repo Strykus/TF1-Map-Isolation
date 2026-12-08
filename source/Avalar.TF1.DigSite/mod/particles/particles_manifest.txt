@@ -1,0 +1,13 @@
+particles_manifest
+{
+ "file" "particles/mp_tf1_harmony_mines_env_ground_fog_fx.pcf"
+ "file" "particles/mp_tf1_harmony_mines_env_steam_fx.pcf"
+ "file" "particles/mp_tf1_harmony_mines_light_glows.pcf"
+ "file" "particles/mp_tf1_harmony_mines_env_smoke_fx_dlc2.pcf"
+ "file" "particles/mp_tf1_harmony_mines_env_steam_fx_dlc2.pcf"
+ "file" "particles/mp_tf1_harmony_mines_env_ground_fog_dlc2.pcf"
+ "file" "particles/mp_tf1_harmony_mines_light_glows_dlc2.pcf"
+ "file" "particles/mp_tf1_harmony_mines_env_dirt_fx_dlc2.pcf"
+ "file" "particles/mp_tf1_harmony_mines_light_glows_warm.pcf"
+ "file" "particles/mp_tf1_harmony_mines_env_sun.pcf"
+}

@@ -1,0 +1,20 @@
+"UnlitTwoTexture"
+{
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/weapons/attachments/ammo_counter_screen_bg_col"
+	"$Texture2" "tf1_assets/mp_tf1_training_ground/effects/dev_scanline"
+	"$translucent" 0
+	"$selfillum" "1"
+
+	"Proxies"
+	{
+		//Horizontal movement speed 
+		"UniformNoise"
+		{
+			"minVal" 0.98
+			"maxVal" 1.0
+			"resultVar" "$color"
+		}
+	}
+}
+
+

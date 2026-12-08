@@ -1,0 +1,24 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$surfaceprop" "metal"
+	"$basetexture" "world\walls\wall_ext_trim_bronze_02_col"
+	"$bumpmap" "world\walls\wall_ext_trim_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\walls\wall_ext_trim_bronze_02_spc"
+	"$reflectiontintshininess" "world\walls\wall_ext_trim_bronze_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "0"
+	"$envmaptint" "[1.86666666666667 2 1.74117647058824]"
+	"$EnvmapSharpnessBias" "-3"
+	"$specularboost" "30"
+	"$speculartint" "[0.9176471 0.6745098 0.4078431]"
+	"$shininess" "world\walls\wall_ext_trim_01_exp"
+	"$envmaplightscale" ".92"
+}

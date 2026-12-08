@@ -1,0 +1,24 @@
+"UnlitTexture"
+{
+	"$nodecal" "1"
+	"$additive" "1"
+	"$no_fullbright" 1
+	"$model" "1"
+	"$vertexalpha" "1"
+	"$translucent" "1"
+
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/vehicle/imc_carrier/imc_carrier_afterburner"
+
+	"$color" "[1 1 1]"
+		
+	"Proxies"
+	{
+		//flicker
+		"UniformNoise"
+		{
+			"minVal" 1.65
+			"maxVal" 1
+			"resultVar" "$color"
+		}
+	}
+}

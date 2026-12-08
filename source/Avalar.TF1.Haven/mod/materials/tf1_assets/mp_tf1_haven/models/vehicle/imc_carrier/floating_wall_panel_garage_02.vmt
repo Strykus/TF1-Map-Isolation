@@ -1,0 +1,25 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+
+	"$surfaceprop" "metalpanel"
+	"$basetexture" "world\metal\floating_wall_panel_garage_02_col"
+	"$bumpmap" "world\metal\floating_wall_panel_garage_02_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\metal\floating_wall_panel_garage_02_spc"
+	"$reflectiontintshininess" "world\metal\floating_wall_panel_garage_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "0"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1 1 1]"
+	"$EnvmapSharpnessBias" "-1"
+	"$specularboost" "2"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "world\metal\floating_wall_panel_garage_02_exp"
+	//Start of freehand input from reVaMpT//
+
+	"$envmaplightscale" ".98"
+	
+}

@@ -1,0 +1,13 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"UnlitTexture"
+{
+
+	"$surfaceprop" "dirt"
+	"$basetexture" "tf1_assets/mp_tf1_training_ground/models/vistas/training/training_sky_col"
+	//Start of freehand input from reVaMpT//
+
+		$allowoverbright 1
+		
+		"$color2" "[1.15 1.15 1.15]"
+}

@@ -1,0 +1,46 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$blendmodulatetexture" "world\switchback\stone\switchback_cliff_rock_01_bm"
+	"$surfaceprop" "rock"
+	"$basetexture" "world\switchback\stone\switchback_cliff_rock_01_col"
+	"$bumpmap" "world\switchback\stone\switchback_cliff_rock_01_nml"
+	"$specularboost" "1"
+	"$reflectiontint" ""
+	"$reflectiontintshininess" ""
+	"$envmapSharpnessBias" "0"
+	"$fresnelamount" "1"
+	"$fresnelintensity" ".5"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininessoverridevalue" "1"
+	"$shininess" ""
+	"$detailscale" "2"
+	"$envmaptint" "[1 1 1]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "rock"
+	"$basetexture2" "world\switchback\stone\switchback_cliff_gravel_01_col"
+	"$bumpmap2" "world\switchback\stone\switchback_cliff_gravel_01_nml"
+	"$specularboost2" "10"
+	"$reflectiontint2" "world\switchback\stone\switchback_cliff_gravel_01_spc"
+	"$reflectiontintshininess2" "world\switchback\stone\switchback_cliff_gravel_01_spc"
+	"$reflectiontintcolor2" "1"
+	"$fresnelamount2" "1"
+	"$fresnelintensity2" ".2"
+	"$fresnelcurvesharpness2" "0.03"
+	//"$envmapLambertian" is using Slot1's value"
+	"$shininessoverridevalue2" "1"
+	"$shininess2" ""
+	//"$detailscale" is using Slot1's value"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[0.1 0.1 0.1]"
+	"$speculartint2" "[1 1 1]"
+	
+}

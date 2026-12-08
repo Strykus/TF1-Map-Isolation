@@ -1,0 +1,25 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "metalpanel"
+	"$basetexture" "models\haven\metal_trim_darkbracket_01_col"
+	"$bumpmap" "models\haven\metal_trim_darkbracket_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "models\haven\metal_trim_darkbracket_01_spc"
+	"$reflectiontintshininess" "models\haven\metal_trim_darkbracket_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "1.07"
+	"$envmaptint" "[0.2 0.2 0.2]"
+	"$EnvmapSharpnessBias" "0"
+	"$speculartint" "[1 1 1]"
+	"$shininess" "models\haven\metal_trim_darkbracket_01_exp"
+}

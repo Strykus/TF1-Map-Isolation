@@ -1,0 +1,27 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "wood"
+	"$basetexture" "world\haven\wood\wood_deck_02_col"
+	"$bumpmap" "world\haven\wood\wood_deck_02_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "world\haven\wood\wood_deck_02_spc"
+	"$reflectiontintshininess" "world\haven\wood\wood_deck_02_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[0.8 0.72156862745098 0.68078431372549]"
+	"$EnvmapSharpnessBias" "-1"
+	"$specularboost" ".5"
+	"$speculartint" "[1 0.9019608 0.8509804]"
+	"$shininess" "world\haven\wood\wood_deck_02_exp"
+	"$envmaplightscale" ".95"
+}

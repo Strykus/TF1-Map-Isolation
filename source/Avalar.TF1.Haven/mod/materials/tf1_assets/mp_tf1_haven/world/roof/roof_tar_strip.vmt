@@ -1,0 +1,12 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "world\roof\roof_tar_strip_col"
+	"$bumpmap" "world\roof\roof_tar_strip_nml"
+	"$surfaceprop" "gravel"
+
+   "$vertexcolor" "1"
+   "$vertexalpha" "1"
+   "$translucent" 1
+   "$decal" 1
+   "$decalscale" 0.25	
+}

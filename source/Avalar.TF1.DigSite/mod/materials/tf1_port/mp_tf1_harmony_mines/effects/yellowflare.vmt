@@ -1,0 +1,7 @@
+"UnlitTexture"
+{
+	"$basetexture" "tf1_port/mp_tf1_harmony_mines/effects/yellowflare"
+	"$additive" "1"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}

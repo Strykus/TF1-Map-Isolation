@@ -1,0 +1,39 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"LightmappedGeneric"
+{
+
+	"$blendmodulatetexture" "tf1_assets/mp_tf1_haven/world/roof/roof_gravel_tarp_bm"
+	"$surfaceprop" "gravel"
+	"$basetexture" "world\roof\roof_gravel_02_col"
+	"$bumpmap" "world\roof\roof_gravel_02_nml"
+	"$specularboost" ".75"
+	"$reflectiontint" "world\roof\roof_gravel_02_spc"
+	"$reflectiontintshininess" "world\roof\roof_gravel_02_spc"
+	"$reflectiontintcolor" "1"
+	"$envmapSharpnessBias" "1"
+	"$fresnelamount" "0"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapLambertian" "2"
+	"$shininess" "world\roof\roof_gravel_02_exp"
+	"$detailscale" "8"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[0.25 0.25 0.25]"
+	"$speculartint" "[1 1 1]"
+	
+
+	"$surfaceprop2" "plastic"
+	"$basetexture2" "world\roof\tarp_roof01_col"
+	"$bumpmap2" "world\roof\tarp_roof01_nml"
+	"$specularboost2" "1"
+	"$reflectiontint2" "world\roof\tarp_roof01_spc"
+	"$reflectiontintshininess2" "world\roof\tarp_roof01_spc"
+	"$shininessblack2" "2"
+	"$shininesswhite2" "200"
+	"$shininess2" "world\roof\tarp_roof01_exp"
+	"$envmap2" "env_cubemap"
+	"$envmaptint2" "[1 1 1]"
+	"$speculartint2" "[1 1 1]"
+	
+}

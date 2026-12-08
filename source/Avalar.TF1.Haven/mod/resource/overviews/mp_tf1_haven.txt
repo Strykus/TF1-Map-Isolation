@@ -1,0 +1,14 @@
+"mp_tf1_haven"
+{
+ assets
+ {
+ minimap overviews/mp_tf1_haven
+ }
+ pos_x -5667
+ pos_y 6705
+ scale 13.000
+ displayDist 2048
+ threatMaxDist 1400
+ threatNearDist 420
+ threatFarDist 1260
+}

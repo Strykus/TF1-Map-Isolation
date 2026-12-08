@@ -1,0 +1,26 @@
+// v1.01
+//This file is auto-generated from reVaMpT. Edit at your own risk.
+"VertexLitGeneric"
+{
+	"$vertexcolor" "1"
+	"$vertcoloristint" "1"
+	"$vertexalpha" "1"
+
+	"$surfaceprop" "metal"
+	"$basetexture" "tf1_assets/mp_tf1_harmony_mines/models/floating_village/tech_panel_01_col"
+	"$bumpmap" "tf1_assets/mp_tf1_harmony_mines/models/floating_village/tech_panel_01_nml"
+	"$envmap" "env_cubemap"
+	"$reflectiontint" "tf1_assets/mp_tf1_harmony_mines/models/floating_village/tech_panel_01_spc"
+	"$reflectiontintshininess" "tf1_assets/mp_tf1_harmony_mines/models/floating_village/tech_panel_01_spc"
+	"$reflectiontintcolor" "1"
+	"$fresnelamount" "1"
+	"$fresnelintensity" "1"
+	"$fresnelcurvesharpness" "0.01"
+	"$envmapfresnel" "1"
+	"$envmapLambertian" "2"
+	"$envmaptint" "[1.03058823529412 1.12 1.2]"
+	"$EnvmapSharpnessBias" "0"
+	"$specularboost" "2.5"
+	"$speculartint" "[0.8588235 0.9333333 1]"
+	"$shininess" "models\floating_village\tech_panel_01_exp"
+}
