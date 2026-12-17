@@ -1,6 +1,6 @@
 {
   "name": "TF1_Dig_Site",
-  "version_number": "1.0.4",
+  "version_number": "1.0.6",
   "website_url": "https://github.com/Strykus/TF1-maps",
   "description": "Titanfall 1 port of the map Dig Site in Titanfall 2",
   "dependencies": []

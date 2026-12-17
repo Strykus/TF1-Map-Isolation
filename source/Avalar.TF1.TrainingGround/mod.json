@@ -1,10 +1,17 @@
 {
   "Name": "Avalar.TF1.TrainingGround",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Training Ground in Titanfall 2",
   "Scripts": [
+    {
+      "Path": "sv_mp_tf1_training_ground_listen_models.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_training_ground_ListenModels_Precache"
+      }
+    },
     {
       "Path": "lobby/sh_mp_tf1_training_ground.gnut",
       "RunOn": "( CLIENT || SERVER ) && MP",

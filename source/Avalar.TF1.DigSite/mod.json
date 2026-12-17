@@ -1,10 +1,17 @@
 {
   "Name": "Avalar.TF1.DigSite",
-  "Version": "1.0.4",
+  "Version": "1.0.6",
   "LoadPriority": 200,
   "RequiredOnClient": true,
   "Description": "Titanfall 1 port of the map Dig Site in Titanfall 2",
   "Scripts": [
+    {
+      "Path": "sv_mp_tf1_harmony_mines_listen_models.nut",
+      "RunOn": "SERVER && MP",
+      "ServerCallback": {
+        "Before": "TF1Port_mp_tf1_harmony_mines_ListenModels_Precache"
+      }
+    },
     {
       "Path": "lobby/sh_mp_tf1_harmony_mines.gnut",
       "RunOn": "( CLIENT || SERVER ) && MP",
